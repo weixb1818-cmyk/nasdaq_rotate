@@ -1,0 +1,16 @@
+{
+  "project": "SOFT 16 Better-XLP",
+  "stages": {
+    "P0": {
+      "plan": "P0_IMPLEMENTATION_PLAN.md",
+      "approved_plan_commit": "3332ec739582f233555d95d78f0a5dd2a0c8350b",
+      "execution_authorization": ["C", "D"],
+      "manager_acceptance": "pending"
+    },
+    "P1": {
+      "requires": ["P0"],
+      "execution_authorization": [],
+      "manager_acceptance": "pending"
+    }
+  }
+}
