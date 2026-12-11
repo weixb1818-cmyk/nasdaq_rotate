@@ -8,7 +8,7 @@
 - 新项目目录尚无 `AGENTS.md`、P0 实施规范或已批准的 P0 验收条目。已检查本地项目和该仓库分支、Issues、PR。
 - Ubuntu 工作区已核对 Git 2.43.0、Python 3.12.3 和 `python3-venv` 可用。可在独立工作树与虚拟环境内执行。
 - 旧项目的公开历史与原 Ubuntu 冻结归档分开保存。原项目 V1/V2 复现基点为 `f1058dcdfc57b6278e658a47c3193d89a0f24a47`，V3-Risk 锁定模型提交为 `3cf0839e5c12c90bab933025c80f360186921add`。SOFT 16 建立只读引用，引用中区分公开分支与本地归档。
-- 输入证据为 [项目章程](../PROJECT_CHARTER.md) 及只读仓库/环境检查。项目章程 SHA-256 为 `a6b05a1fc061b52d6dd04837674310ecf0ba49d573c2630a5d8a8fc0488c01cd`。
+- 输入证据为 [项目章程](PROJECT_CHARTER.md) 及只读仓库/环境检查。项目章程 SHA-256 为 `a6b05a1fc061b52d6dd04837674310ecf0ba49d573c2630a5d8a8fc0488c01cd`。
 
 ## Round B 拟实施范围
 
