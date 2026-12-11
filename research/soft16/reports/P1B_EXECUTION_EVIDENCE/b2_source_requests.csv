@@ -1,0 +1,12 @@
+key,url,retrieved_utc,status,sha256,bytes,archive,result
+CHWY-facts,https://data.sec.gov/api/xbrl/companyfacts/CIK0001766502.json,2026-12-11T16:03:19+00:00,200,18a1bb90c17ea3de9ba937b4f0b6870a8ef8359d48b499414c639991fef06a7f,1193372,source-CHWY-facts.gz,VERIFIED_PAYLOAD
+PG-facts,https://data.sec.gov/api/xbrl/companyfacts/CIK0000080424.json,2026-12-11T16:03:20+00:00,200,c6ae61e012a2b4aadeaa49400847842dd637a4a4a03cbdf4dfff27dffd78f8d1,3952646,source-PG-facts.gz,VERIFIED_PAYLOAD
+ROL-facts,https://data.sec.gov/api/xbrl/companyfacts/CIK0000084839.json,2026-12-11T16:03:20+00:00,200,51d2c2a13616dc72cb7a0bb899210968f61b9febc70ff619b2cf97048abbcdd7,3041851,source-ROL-facts.gz,VERIFIED_PAYLOAD
+COST-release,https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-Fourth-Quarter-and-Fiscal-Year-2026-Operating-Results/,2026-12-11T16:03:21+00:00,200,5750f83583cbf6004bacf98ef5961b70d105fe69393eacb7a9bb2cc161fdeffa,168647,source-COST-release.gz,VERIFIED_PAYLOAD
+CHWY-release,https://investor.chewy.com/news-and-events/news/news-details/2026/Chewy-Announces-Fiscal-Fourth-Quarter-and-Full-Year-2025-Financial-Results/default.aspx,2026-12-11T16:03:21+00:00,200,a68a1c02db02f0760d2341ad852014350fb50304e7794bdc8f78a371b11c159d,332367,source-CHWY-release.gz,VERIFIED_PAYLOAD
+PG-release,https://www.pginvestor.com/news/news-details/2026/PG-Announces-Fiscal-Year-2026-Second-Quarter-Results/default.aspx,2026-12-11T16:03:23+00:00,200,7d1b058aef638a70b4d8ce48b1f01ed19367ea102b06179d209343299d18576a,365650,source-PG-release.gz,VERIFIED_PAYLOAD
+PG-sec-exhibit,https://www.sec.gov/Archives/edgar/data/80424/000008042426000006/fy2526q2ond8-kexhibit991.htm,2026-12-11T16:03:24+00:00,403,,0,,HTTPError: HTTP Error 403: Forbidden
+ROL-sec-10k,https://www.sec.gov/Archives/edgar/data/84839/000008483926000008/rol-20251231.htm,2026-12-11T16:03:24+00:00,403,,0,,HTTPError: HTTP Error 403: Forbidden
+ORLY-sec-10k,https://www.sec.gov/Archives/edgar/data/898173/000089817326000009/orly-20251231x10k.htm,2026-12-11T16:03:25+00:00,403,,0,,HTTPError: HTTP Error 403: Forbidden
+PLNT-sec-10k,https://www.sec.gov/Archives/edgar/data/1637207/000163720726000011/plnt-20251231.htm,2026-12-11T16:03:25+00:00,403,,0,,HTTPError: HTTP Error 403: Forbidden
+DEO-release,https://www.diageo.com/en/news-and-media/press-releases/2026/2026-preliminary-results-year-ended-30-june-2026,2026-12-11T16:03:25+00:00,200,809363adb4581525fbe966422eafcb90d1cf170e3c129f4e426b492c8cd50565,323324,source-DEO-release.gz,VERIFIED_PAYLOAD

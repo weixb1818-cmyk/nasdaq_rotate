@@ -1,0 +1,8 @@
+Attempt 1: B1 replay and financial checks passed. Register check failed on E13 because the initial test treated the 8-K event date as the reporting-period end.
+Resolution: keep the measurement period from the exhibit and compare it with the distinct event and disclosure dates from submissions. No original data changed.
+Frozen manifests match approved Git objects, 7/11 B2 HTTP raw captures verified
+B1 byte-identical replay of three outputs
+B1 directory counts {'U01': Counter({'rows': 5604, 'etf': 1313, 'test_issue': 8}), 'U02': Counter({'rows': 7726, 'etf': 4579, 'test_issue': 30})}; 34 sample securities, 33 entity/control keys, 32 research leads
+B2 recalculated Costco cash flow, Chewy denominator and ratio, P&G revenue and margin bridges, Rollins and ORLY revenue reconciliation and MO shipments
+B2/B3 traceability: 38 evidence rows and 32 decisions, cutoff and source periods verified
+B3: {'证据不足': 22, '保留观察': 6, '排除': 2, '深入研究': 2}

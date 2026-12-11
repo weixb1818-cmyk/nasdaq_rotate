@@ -1,0 +1,33 @@
+issuer_key,issuer_name,symbol,cik,identity_status,research_entry,commercial_potential,evidence_availability,decision,decision_reason,next_decisive_check,evidence_ids
+CIK:0000021344,COCA COLA CO,KO,0000021344,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,饮用频率与装瓶渠道具有待检验的消费路径，需区分外部品牌捕获和装瓶商出货,已核证券与申报入口，本轮未抽到同品同地的终端购买或厂价证据,证据不足,已定位报表不足以区分价量和终端品牌留存,若后续能取得同产品范围的标准箱数、净收入及终端匹配，再评估,U-KO
+CIK:0000865752,Monster Beverage Corp,MNST,0000865752,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,能量饮料的可重复购买可能形成渠道优势，促销增长与留存待区分,仅核证券与申报入口，品牌成熟队列、货架覆盖与实付价UNKNOWN,证据不足,出货与铺货不能作为同家庭品牌选择证据,若能取得同SKU渠道扫销和净价，再核促销撤回后销量,U-MNST
+CIK:0000829224,STARBUCKS CORP,SBUX,0000829224,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,门店便利、购买频次和会员关系是可分检的问题，关店和结构变化可能解释同店改善,原公告核到可比范围与交易/客单拆分，留存与实付标准净价UNKNOWN,保留观察,有同店交易区分客流与客单，但经营门店成熟不等于客户成熟,只在可核常价和同客户分母或独立行为调查时重开留存,E13
+CIK:0001341766,"Celsius Holdings, Inc.",CELH,0001341766,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,能量饮料可能有常规补货，新增分销和并购可能拉高合并销售,已核证券与申报入口，未取得合并范围一致的SKU购买、折让或促销数据,证据不足,成熟复购与渠道扩张无法分开,若以同店同品排除新增渠道与并购后仍有行为证据，重开,U-CELH
+CIK:0001418135,Keurig Dr Pepper Inc.,KDP,0001418135,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,咖啡设备与胶囊可能形成互补消费，设备平台份额不等于胶囊复购,已核证券与申报入口，分同户的机器与耗材留存未取,证据不足,集团饮料结构和供应合同不能替代用户补货,只有可定位设备装机与可比胶囊净量分母再核,U-KDP
+CIK:0000077476,PEPSICO INC,PEP,0000077476,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,饮料与零食均可能反复购买，集团净价或组合不能确认某品牌捕获,已核证券与申报入口，未核固定范围品牌量价桥及家庭替代,证据不足,跨品类和地域使汇总转化不可识别,若北美指定产品群有相同规格价格和需求及成本，可限范围复核,U-PEP
+CIK:0001866581,Dutch Bros Inc.,BROS,0001866581,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,驾车购买的便利或许驱动重复进店，扩店和优惠可能形成替代解释,已核A类普通股与申报入口，未核会员到期或同期老店成熟客群指标,证据不足,需要排除扩店分母与不同促销环境,取得成熟店交易及适用会员分母才比较,U-BROS
+CIK:0001413329,Philip Morris International Inc.,PM,0001413329,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,产品代际转换可能影响持续需求，依赖与合规成本须分开,已核证券与申报入口，独立终端迁移、合规现金和可退出性未核,证据不足,停止把产品依赖及转换本身当作优势,只接受可验证合规渠道、保护义务与终端用途分拆,U-PM
+CIK:0000764180,"ALTRIA GROUP, INC.",MO,0000764180,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,经销渠道与不同烟草品类可能影响现金，调价、销量走弱和法律暴露并存,原申报出货表可复算，净厂价、客户选择及产品风险未完成,证据不足,批发出货含促销单位，分部价格归因不是终端弹性。停止依赖驱动的优势主张,只有独立合规的终端和按产品风险敞口足够时才重开,E14
+CIK:0001303523,British American Tobacco p.l.c.,BTI,0001303523,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,多品类及渠道转换待证，地域监管与替代效应不能混作品牌留存,已核交易所ADS及比例，申报入口可定位，消费者与合规业务现金未取,证据不足,存托身份准确仅说明交易工具。无证据将依赖计为壁垒,按法域分产品、成本及合规客户数据才能重开,U-BTI
+REFERENCE:IMBBY,Imperial Brands,IMBBY,UNKNOWN,OTC_REFERENCE,LEGACY_REVIEW_SEED,渠道和品牌命题未评价,OTCQX有赞助ADR已核，企业CIK和交易所身份不适用本轮主范围,排除,仅限美国交易所经营证券的样本边界,以单独OTC授权研究，不能解释为企业质量差,U-IMBBY
+CIK:0001290677,"Turning Point Brands, Inc.",TPB,0001290677,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,细分烟草和消费品渠道可能重复采购，产品组合及促销为干扰,已核证券与申报入口，终端队列和产品合规分母未取得,证据不足,停止以复购等同依赖优势的判断，未区分经销补库和消费行为,须有可查的终端及合规口径才能核,U-TPB
+REFERENCE:JAPAY,Japan Tobacco,JAPAY,UNKNOWN,OTC_REFERENCE,LEGACY_REVIEW_SEED,产品需求和多业务结构未评价,非赞助场外ADR已核，企业CIK和美国交易所资格未纳入本轮,排除,仅限上市市场边界，存托比例不改变OTC身份,只有另获OTC范围批准才研究，不推断企业质量,U-JAPAY
+CIK:0000835403,DIAGEO PLC,DEO,0000835403,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,酒类分销和品类品牌可能创造价格或结构收益，酒类风险须独立审计,发行人报告集团有机量价、同口径Price/Mix和报表收入可读，明细不足,保留观察,可查合并量与Price/Mix方向，但集团组合未识别单品牌净价或终端购买,优先核能单列销量、税制和折让的同品同渠道资料,E15
+CIK:0001668717,Anheuser-Busch InBev SA/NV,BUD,0001668717,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,品牌与分销规模待检验，全球结构和终端单价需区分,核ADS标签与比例、申报可定位，未取得净价与渠道反应,证据不足,合规酒类复购和渠道能力的独立证据未取,能查可比消费份额、税费与促销口径才重开,U-BUD
+CIK:0000016918,"CONSTELLATION BRANDS, INC.",STZ,0000016918,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,啤酒的零售渠道与特定产品需求具有可检验经济路径,已核证券与申报入口，未取得经销去库存和终端扫销的可比记录,证据不足,增长可能是经销端库存或组合，未证实净价及实际复购,若能对应经销出货、终端量价与工作资本，核单一业务边界,U-STZ
+CIK:0000014693,BROWN FORMAN CORP,BF.B,0000014693,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,陈酿品类与品牌可能具有习惯性需求，库存长周期影响现金,已核B类股票与A类同发行人；未核可比分部销量和净价,证据不足,公司双类别只对证券身份有意义，品牌溢价与净现金未知,用可核终端量价、陈年库存和可比财务期间才进入评估,U-BF.B
+CIK:0000024545,MOLSON COORS BEVERAGE CO,TAP,0000024545,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,啤酒及渠道竞争可能影响销量和经销效率,已核B类证券与申报入口，同品同包的净实现价未取,证据不足,不能从深库存或品类规模识别留存和定价权,拿到分渠道可比量价和竞争替代才核,U-TAP
+CIK:0001565025,AMBEV S.A.,ABEV,0001565025,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,品牌和区域渠道可能提供可测试需求，跨币种或税制带来口径差异,ADS每份代表1普通股已核，未取得同法域可比终端量价,证据不足,主体合并层增长不足以回答同市场品牌保持,当售价量及成本能同法域勾稽时重开,U-ABEV
+CIK:0001635327,Flutter Entertainment plc,FLUT,0001635327,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,当地牌照与合规平台可能解释部分运营价值，不能依赖高频投注,纽交所普通股与英国退市事件已核，未取同市场成熟队列或消费者保护实施数据,证据不足,身份变化不能当经营优势。阻碍退出与损害的主张无资格,应先有同法域保护、净博彩收入和低风险客户分母,U-FLUT
+CIK:0001883685,DraftKings Inc.,DKNG,0001883685,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,商业命题须限定合规服务与消费者自愿持续性，月度付费活动不足以衡量,MUP定义及势头已核，促销、用户分母、成熟队列和独立保护效果不足,证据不足,月均去重付费账户会混合获客、参加和复访。停止把参与频率当作优势,仅在合规保护独立可证且付费队列有可审计窗口时重开,E16
+CIK:0001300514,LAS VEGAS SANDS CORP,LVS,0001300514,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,目的地娱乐可能重复造访，旅游和地区许可同时影响业务,已核证券与申报入口，持牌线下终端队列及风险分母未取,证据不足,访客和多业态收入无法拆为合法可持续复购,只有物业与博彩、住宿及消费者保护口径分离后才复核,U-LVS
+CIK:0000789570,MGM Resorts International,MGM,0000789570,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,度假和平台渠道存在不同的复访机会，需拆实体与品牌,已核证券与申报入口，部分权益实体与交易主体的行为数据未取,证据不足,集团口径无法解释平台持续使用及风险集中,需同州运营主体、促销、保护和经济权益范围同时可核,U-MGM
+CIK:0001174922,WYNN RESORTS LTD,WYNN,0001174922,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,房宿与博彩组合的可比性受高端客群和区域规则影响,已核证券与申报入口，未核不同司法区线下客户与合法保护暴露,证据不足,酒店与博彩混合，风险与现金不能从总收入分拆,只有相同许可地域的消费分层与非博彩现金可核才再评估,U-WYNN
+CIK:0000921738,"PENN Entertainment, Inc.",PENN,0000921738,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,线下娱乐与线上业务留存需分别解释，促销会改变付费参与,已核证券与申报入口，未取得成熟队列、有效保护和分部现金桥,证据不足,已知身份不能支撑线上平台和线下资产的客户壁垒,分区域主体核保护机制及资金，再查可比客群,U-PENN
+CIK:0000020212,Churchill Downs Inc,CHDN,0000020212,EXCHANGE_VERIFIED,LEGACY_REVIEW_SEED,赛马、场地和博彩的需求周期与风险可能不同,已核证券与申报入口，未核与合规经营一致的队列和业务现金分母,证据不足,赛事参加或下注量不等于品牌连续需求,只在分业态、保护可核及原始量价可对账时重开,U-CHDN
+CIK:0000909832,COSTCO WHOLESALE CORP /NEW,COST,0000909832,EXCHANGE_VERIFIED,DISCLOSURE_SAMPLE,付费会员提供可检验的到期续费机制，存在可定位的费率变化和会费会计边界,原10-K的规则与数值可定位，合并CFO/CapEx可核；客户分母和促销分组未知,深入研究,窄问题可比较调价前后同定义续费窗口与会费递延确认，足以影响是否值得进一步查证,经另行批准再核同口径时窗、地区和促销，缺必要对照停止因果与会员现金归因,E01 E02 E03
+CIK:0000080424,PROCTER & GAMBLE Co,PG,0000080424,EXCHANGE_VERIFIED,DISCLOSURE_SAMPLE,日用品的持续需求可与企业量价及毛利归因分开观察,同口径8-K和10-Q双来源、XBRL收入、拆分和毛利桥可核，标准单位净价未取得,深入研究,窄问题可跨相同公开报告窗口查价格与销量及利润变化是否持续，聚合桥可提供反证,下一步仅查匹配的分部季度桥及成本，对厂商SKU净价和弹性维持停机,E06 E07
+CIK:0001766502,"Chewy, Inc.",CHWY,0001766502,EXCHANGE_VERIFIED,DISCLOSURE_SAMPLE,有补货便利的机制，但自选客群和价格促销可能解释其收入占比,Autoship分子与合并收入分母可复算，客户续订和纯订阅收入未分开,保留观察,收入比率不含固定到期队列，消费习惯仍未证实,可核纯订阅与渠道、退出条件及到期客户分母后再判断机制,E04 E05
+CIK:0001637207,"Planet Fitness, Inc.",PLNT,0001637207,EXCHANGE_VERIFIED,FORMAT_SAMPLE,直营与加盟按月付费可能形成重复关系，价格等级和退出费用需区分,同馆账单增长有定义，发行人未以流失率作为经营指标，个人队列未取,保留观察,同馆分母是门店集合，加盟收费和集团收入不同,只有可复核续费分母和差异化取消条款才进入机制验证,E08
+CIK:0000084839,ROLLINS INC,ROL,0000084839,EXCHANGE_VERIFIED,FORMAT_SAMPLE,住宅服务合同及交付周期是跨行业可检验场景，实际到期续约未知,报表住宅、商用及合并现金可分；约75%口径无可核分母,保留观察,报表分组有辨识力，住宅合约现金与成熟续约证据不足,核住宅与商用独立续订、取消、现金和维持性投入才复开,E09 E10
+CIK:0000898173,O REILLY AUTOMOTIVE INC,ORLY,0000898173,EXCHANGE_VERIFIED,FORMAT_SAMPLE,本地可用库存和及时交付有可能创造差异，DIY和专业采购应分别观察,客户分组收入可重算，同店及同SKU定性说明可追，真实在库和跨店替代未知,保留观察,总同店增长不能解释两渠道交易方向，也不能证明库存网络优势,如能匹配当地在库、竞争和DIY或商用分母，再判断渠道优势,E11 E12
