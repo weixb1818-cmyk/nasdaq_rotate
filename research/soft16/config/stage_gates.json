@@ -4,13 +4,76 @@
     "P0": {
       "plan": "P0_IMPLEMENTATION_PLAN.md",
       "approved_plan_commit": "3332ec739582f233555d95d78f0a5dd2a0c8350b",
-      "execution_authorization": ["C", "D"],
-      "manager_acceptance": "pending"
+      "execution_authorization": [
+        "C",
+        "D"
+      ],
+      "manager_acceptance": "passed"
     },
     "P1": {
-      "requires": ["P0"],
-      "execution_authorization": [],
-      "manager_acceptance": "pending"
+      "requires": [
+        "P0"
+      ],
+      "manager_acceptance": "P1-A passed",
+      "sub_stages": {
+        "P1-A": {
+          "manager_acceptance": "passed",
+          "execution_authorization": []
+        },
+        "P1-B": {
+          "status": "discovery_planning_proposed",
+          "execution_authorization": [],
+          "manager_approval_required": true
+        },
+        "P1-C": {
+          "status": "blocked",
+          "requires": [
+            "P1-B"
+          ]
+        },
+        "P1-D": {
+          "status": "blocked",
+          "requires": [
+            "P1-C"
+          ]
+        }
+      }
+    },
+    "P2": {
+      "requires": [
+        "P1"
+      ],
+      "status": "blocked"
+    },
+    "P3": {
+      "requires": [
+        "P2"
+      ],
+      "status": "blocked"
+    },
+    "P4": {
+      "requires": [
+        "P3"
+      ],
+      "status": "blocked"
+    },
+    "P5": {
+      "requires": [
+        "P4"
+      ],
+      "status": "blocked"
+    },
+    "P6": {
+      "requires": [
+        "P5"
+      ],
+      "status": "blocked"
+    },
+    "P7": {
+      "requires": [
+        "P6"
+      ],
+      "status": "blocked"
     }
   }
 }
