@@ -1,0 +1,271 @@
+model,cost_bps,sector,contribution
+selected_A,0,Alcohol,0.0021013315153286458
+selected_A,0,Caffeine,0.1538818530325345
+selected_A,0,Gaming,-0.0075456507299897
+selected_A,0,Nicotine,0.3556078193063403
+selected_A,0,Trading costs,-0.0
+selected_A,10,Alcohol,0.0020774789935920947
+selected_A,10,Caffeine,0.15364749612853754
+selected_A,10,Gaming,-0.0075119157708401895
+selected_A,10,Nicotine,0.35512248630633314
+selected_A,10,Trading costs,-0.0017616284308571428
+selected_A,25,Alcohol,0.0020418293096528366
+selected_A,25,Caffeine,0.15329693728543495
+selected_A,25,Gaming,-0.007461475597940461
+selected_A,25,Nicotine,0.354396438380993
+selected_A,25,Trading costs,-0.004396512896275295
+selected_B,0,Alcohol,0.006063463686765708
+selected_B,0,Caffeine,0.1734699040321495
+selected_B,0,Gaming,-0.006321162868182384
+selected_B,0,Nicotine,0.3996597047368579
+selected_B,0,Trading costs,-0.0
+selected_B,10,Alcohol,0.006031276598844993
+selected_B,10,Caffeine,0.17321350097453414
+selected_B,10,Gaming,-0.0062947910110505104
+selected_B,10,Nicotine,0.3991157143980033
+selected_B,10,Trading costs,-0.0017619757246843948
+selected_B,25,Alcohol,0.005983160183739705
+selected_B,25,Caffeine,0.17282994744504684
+selected_B,25,Gaming,-0.006255359354564203
+selected_B,25,Nicotine,0.39830189542610106
+selected_B,25,Trading costs,-0.004397425607090888
+selected_C,0,Alcohol,0.0013092150286774587
+selected_C,0,Caffeine,0.14384062700368852
+selected_C,0,Gaming,-0.009577535956687346
+selected_C,0,Nicotine,0.33381309172959517
+selected_C,0,Trading costs,-0.0
+selected_C,10,Alcohol,0.0012882517834577126
+selected_C,10,Caffeine,0.14362110868392564
+selected_C,10,Gaming,-0.009535335031700233
+selected_C,10,Nicotine,0.3333555634019422
+selected_C,10,Trading costs,-0.0017637454932047936
+selected_C,25,Alcohol,0.001256919450281755
+selected_C,25,Caffeine,0.14329274689657873
+selected_C,25,Gaming,-0.009472238504085085
+selected_C,25,Nicotine,0.3326711168599522
+selected_C,25,Trading costs,-0.004401777862688361
+baseline_A,0,Alcohol,0.019060592231485176
+baseline_A,0,Caffeine,0.1147702845329067
+baseline_A,0,Gaming,-0.07896895360276625
+baseline_A,0,Nicotine,0.2871912303585404
+baseline_A,0,Trading costs,-0.0
+baseline_A,10,Alcohol,0.01901605443262222
+baseline_A,10,Caffeine,0.11461398034141015
+baseline_A,10,Gaming,-0.07884622506647551
+baseline_A,10,Nicotine,0.28684973956648496
+baseline_A,10,Trading costs,-0.0014979032654452995
+baseline_A,25,Alcohol,0.018949423858971165
+baseline_A,25,Caffeine,0.11438012225662592
+baseline_A,25,Gaming,-0.07866260817265078
+baseline_A,25,Nicotine,0.2863387987064163
+baseline_A,25,Trading costs,-0.0037389589110288224
+baseline_B,0,Alcohol,0.021437586631716916
+baseline_B,0,Caffeine,0.1257520152590685
+baseline_B,0,Gaming,-0.06039295891027421
+baseline_B,0,Nicotine,0.3262010092976104
+baseline_B,0,Trading costs,-0.0
+baseline_B,10,Alcohol,0.021387828783889822
+baseline_B,10,Caffeine,0.12558299107500967
+baseline_B,10,Gaming,-0.060299784464655226
+baseline_B,10,Nicotine,0.3258122297245186
+baseline_B,10,Trading costs,-0.0014949026047162972
+baseline_B,25,Alcohol,0.021313385663639266
+baseline_B,25,Caffeine,0.1253300966836746
+baseline_B,25,Gaming,-0.06016038033968704
+baseline_B,25,Nicotine,0.3252305287434697
+baseline_B,25,Trading costs,-0.0037315239507158537
+baseline_C,0,Alcohol,0.017572747322061256
+baseline_C,0,Caffeine,0.10758051743919823
+baseline_C,0,Gaming,-0.0978933864958196
+baseline_C,0,Nicotine,0.2691724896903469
+baseline_C,0,Trading costs,-0.0
+baseline_C,10,Alcohol,0.01753175618734215
+baseline_C,10,Caffeine,0.10743501379658826
+baseline_C,10,Gaming,-0.0977417885253826
+baseline_C,10,Nicotine,0.2688537158737758
+baseline_C,10,Trading costs,-0.001491805913719113
+baseline_C,25,Alcohol,0.01747043136094536
+baseline_C,25,Caffeine,0.10721731337969789
+baseline_C,25,Gaming,-0.0975149791670036
+baseline_C,25,Nicotine,0.26837676200747485
+baseline_C,25,Trading costs,-0.0037237395173048693
+baseline_exFLUT_A,0,Alcohol,0.025558992571169746
+baseline_exFLUT_A,0,Caffeine,0.2521083437324739
+baseline_exFLUT_A,0,Gaming,-0.004060858667271416
+baseline_exFLUT_A,0,Nicotine,0.4105340331987146
+baseline_exFLUT_A,0,Trading costs,-0.0
+baseline_exFLUT_A,10,Alcohol,0.025493761667442234
+baseline_exFLUT_A,10,Caffeine,0.2517535833838158
+baseline_exFLUT_A,10,Gaming,-0.0040259988964239275
+baseline_exFLUT_A,10,Nicotine,0.4099510980251386
+baseline_exFLUT_A,10,Trading costs,-0.0019120166649900794
+baseline_exFLUT_A,25,Alcohol,0.025396219563200824
+baseline_exFLUT_A,25,Caffeine,0.25122289094909606
+baseline_exFLUT_A,25,Gaming,-0.0039738828687284275
+baseline_exFLUT_A,25,Nicotine,0.40907906093577806
+baseline_exFLUT_A,25,Trading costs,-0.004771736756443934
+baseline_exFLUT_B,0,Alcohol,0.029949855894190084
+baseline_exFLUT_B,0,Caffeine,0.24805767258603745
+baseline_exFLUT_B,0,Gaming,-0.0028617773928541375
+baseline_exFLUT_B,0,Nicotine,0.4455374482027724
+baseline_exFLUT_B,0,Trading costs,-0.0
+baseline_exFLUT_B,10,Alcohol,0.02987778235060464
+baseline_exFLUT_B,10,Caffeine,0.24771098571888403
+baseline_exFLUT_B,10,Gaming,-0.002837242090307099
+baseline_exFLUT_B,10,Nicotine,0.4449143882566168
+baseline_exFLUT_B,10,Trading costs,-0.0018643924391027467
+baseline_exFLUT_B,25,Alcohol,0.02976999508048069
+baseline_exFLUT_B,25,Caffeine,0.2471923479746348
+baseline_exFLUT_B,25,Gaming,-0.002800557003310356
+baseline_exFLUT_B,25,Nicotine,0.4439822879537738
+baseline_exFLUT_B,25,Trading costs,-0.004653083464932317
+baseline_exFLUT_C,0,Alcohol,0.021522959812077327
+baseline_exFLUT_C,0,Caffeine,0.21993536505433026
+baseline_exFLUT_C,0,Gaming,-0.006245586772413998
+baseline_exFLUT_C,0,Nicotine,0.3598181192202279
+baseline_exFLUT_C,0,Trading costs,-0.0
+baseline_exFLUT_C,10,Alcohol,0.021468607302391727
+baseline_exFLUT_C,10,Caffeine,0.21962819740745193
+baseline_exFLUT_C,10,Gaming,-0.0061877025995188024
+baseline_exFLUT_C,10,Nicotine,0.35931017259385606
+baseline_exFLUT_C,10,Trading costs,-0.0018915989966731273
+baseline_exFLUT_C,25,Alcohol,0.02138733917842323
+baseline_exFLUT_C,25,Caffeine,0.21916872793294292
+baseline_exFLUT_C,25,Gaming,-0.006101180181055762
+baseline_exFLUT_C,25,Nicotine,0.3585503741227049
+baseline_exFLUT_C,25,Trading costs,-0.004720535308143203
+selected_common_A,0,Alcohol,-0.00516039023061542
+selected_common_A,0,Caffeine,0.12577706081245316
+selected_common_A,0,Gaming,-0.04282826296111066
+selected_common_A,0,Nicotine,0.2821432788893281
+selected_common_A,0,Trading costs,-0.0
+selected_common_A,10,Alcohol,-0.005175187647818217
+selected_common_A,10,Caffeine,0.1256086755304558
+selected_common_A,10,Gaming,-0.04276855369421829
+selected_common_A,10,Nicotine,0.28181225154421274
+selected_common_A,10,Trading costs,-0.0014441407433448683
+selected_common_A,25,Alcohol,-0.0051973163519244
+selected_common_A,25,Caffeine,0.1253567537083087
+selected_common_A,25,Gaming,-0.04267922262637942
+selected_common_A,25,Nicotine,0.2813169811177311
+selected_common_A,25,Trading costs,-0.003604690903129759
+selected_common_B,0,Alcohol,-0.0038906113742644757
+selected_common_B,0,Caffeine,0.1335572300363205
+selected_common_B,0,Gaming,-0.03290696905761088
+selected_common_B,0,Nicotine,0.3209206764375534
+selected_common_B,0,Trading costs,-0.0
+selected_common_B,10,Alcohol,-0.003910132935534199
+selected_common_B,10,Caffeine,0.13337901958633983
+selected_common_B,10,Gaming,-0.032860884978680685
+selected_common_B,10,Nicotine,0.3205407172263021
+selected_common_B,10,Trading costs,-0.0014607066670492275
+selected_common_B,25,Alcohol,-0.003939327480014569
+selected_common_B,25,Caffeine,0.13311239817259812
+selected_common_B,25,Gaming,-0.03279194001919384
+selected_common_B,25,Nicotine,0.31997223485772036
+selected_common_B,25,Trading costs,-0.003646003179626156
+selected_common_C,0,Alcohol,-0.005261069361587406
+selected_common_C,0,Caffeine,0.11699908948357599
+selected_common_C,0,Gaming,-0.053084581271478984
+selected_common_C,0,Nicotine,0.2633948563828753
+selected_common_C,0,Trading costs,-0.0
+selected_common_C,10,Alcohol,-0.0052740031773879405
+selected_common_C,10,Caffeine,0.11684326182526482
+selected_common_C,10,Gaming,-0.05301094551214293
+selected_common_C,10,Nicotine,0.2630869879174638
+selected_common_C,10,Trading costs,-0.0014330554186982036
+selected_common_C,25,Alcohol,-0.00529334358984131
+selected_common_C,25,Caffeine,0.11661012907541544
+selected_common_C,25,Gaming,-0.052900780044136717
+selected_common_C,25,Nicotine,0.26262636821668306
+selected_common_C,25,Trading costs,-0.0035770018204166476
+baseline_common_A,0,Alcohol,0.019060592231485176
+baseline_common_A,0,Caffeine,0.1147702845329067
+baseline_common_A,0,Gaming,-0.07896895360276625
+baseline_common_A,0,Nicotine,0.2871912303585404
+baseline_common_A,0,Trading costs,-0.0
+baseline_common_A,10,Alcohol,0.01901605443262222
+baseline_common_A,10,Caffeine,0.11461398034141015
+baseline_common_A,10,Gaming,-0.07884622506647551
+baseline_common_A,10,Nicotine,0.28684973956648496
+baseline_common_A,10,Trading costs,-0.0014979032654452995
+baseline_common_A,25,Alcohol,0.018949423858971165
+baseline_common_A,25,Caffeine,0.11438012225662592
+baseline_common_A,25,Gaming,-0.07866260817265078
+baseline_common_A,25,Nicotine,0.2863387987064163
+baseline_common_A,25,Trading costs,-0.0037389589110288224
+baseline_common_B,0,Alcohol,0.021437586631716916
+baseline_common_B,0,Caffeine,0.1257520152590685
+baseline_common_B,0,Gaming,-0.06039295891027421
+baseline_common_B,0,Nicotine,0.3262010092976104
+baseline_common_B,0,Trading costs,-0.0
+baseline_common_B,10,Alcohol,0.021387828783889822
+baseline_common_B,10,Caffeine,0.12558299107500967
+baseline_common_B,10,Gaming,-0.060299784464655226
+baseline_common_B,10,Nicotine,0.3258122297245186
+baseline_common_B,10,Trading costs,-0.0014949026047162972
+baseline_common_B,25,Alcohol,0.021313385663639266
+baseline_common_B,25,Caffeine,0.1253300966836746
+baseline_common_B,25,Gaming,-0.06016038033968704
+baseline_common_B,25,Nicotine,0.3252305287434697
+baseline_common_B,25,Trading costs,-0.0037315239507158537
+baseline_common_C,0,Alcohol,0.017572747322061256
+baseline_common_C,0,Caffeine,0.10758051743919823
+baseline_common_C,0,Gaming,-0.0978933864958196
+baseline_common_C,0,Nicotine,0.2691724896903469
+baseline_common_C,0,Trading costs,-0.0
+baseline_common_C,10,Alcohol,0.01753175618734215
+baseline_common_C,10,Caffeine,0.10743501379658826
+baseline_common_C,10,Gaming,-0.0977417885253826
+baseline_common_C,10,Nicotine,0.2688537158737758
+baseline_common_C,10,Trading costs,-0.001491805913719113
+baseline_common_C,25,Alcohol,0.01747043136094536
+baseline_common_C,25,Caffeine,0.10721731337969789
+baseline_common_C,25,Gaming,-0.0975149791670036
+baseline_common_C,25,Nicotine,0.26837676200747485
+baseline_common_C,25,Trading costs,-0.0037237395173048693
+baseline_exFLUT_common_A,0,Alcohol,0.020732984704733653
+baseline_exFLUT_common_A,0,Caffeine,0.12211404122153638
+baseline_exFLUT_common_A,0,Gaming,-0.030704294400000744
+baseline_exFLUT_common_A,0,Nicotine,0.306723736997072
+baseline_exFLUT_common_A,0,Trading costs,-0.0
+baseline_exFLUT_common_A,10,Alcohol,0.020685356438707007
+baseline_exFLUT_common_A,10,Caffeine,0.12194789468601074
+baseline_exFLUT_common_A,10,Gaming,-0.03065524699408674
+baseline_exFLUT_common_A,10,Nicotine,0.30635946779746653
+baseline_exFLUT_common_A,10,Trading costs,-0.0014846140765752969
+baseline_exFLUT_common_A,25,Alcohol,0.020614102413257684
+baseline_exFLUT_common_A,25,Caffeine,0.12169931585202218
+baseline_exFLUT_common_A,25,Gaming,-0.030581865668178214
+baseline_exFLUT_common_A,25,Nicotine,0.30581445184059475
+baseline_exFLUT_common_A,25,Trading costs,-0.003705810472600879
+baseline_exFLUT_common_B,0,Alcohol,0.022896916906152934
+baseline_exFLUT_common_B,0,Caffeine,0.1319137639725379
+baseline_exFLUT_common_B,0,Gaming,-0.023011369417282507
+baseline_exFLUT_common_B,0,Nicotine,0.34277850335574545
+baseline_exFLUT_common_B,0,Trading costs,-0.0
+baseline_exFLUT_common_B,10,Alcohol,0.022844483535104262
+baseline_exFLUT_common_B,10,Caffeine,0.13173649825631972
+baseline_exFLUT_common_B,10,Gaming,-0.022974844060707746
+baseline_exFLUT_common_B,10,Nicotine,0.34237015565292306
+baseline_exFLUT_common_B,10,Trading costs,-0.0014853621335336742
+baseline_exFLUT_common_B,25,Alcohol,0.02276603760785072
+baseline_exFLUT_common_B,25,Caffeine,0.13147127653034452
+baseline_exFLUT_common_B,25,Gaming,-0.022920196054455753
+baseline_exFLUT_common_B,25,Nicotine,0.34175918141621675
+baseline_exFLUT_common_B,25,Trading costs,-0.003707724476641472
+baseline_exFLUT_common_C,0,Alcohol,0.017481533752078185
+baseline_exFLUT_common_C,0,Caffeine,0.10626493603601823
+baseline_exFLUT_common_C,0,Gaming,-0.05259094368204356
+baseline_exFLUT_common_C,0,Nicotine,0.267566682164001
+baseline_exFLUT_common_C,0,Trading costs,-0.0
+baseline_exFLUT_common_C,10,Alcohol,0.01744196378123562
+baseline_exFLUT_common_C,10,Caffeine,0.10612317764266245
+baseline_exFLUT_common_C,10,Gaming,-0.05250790346365816
+baseline_exFLUT_common_C,10,Nicotine,0.2672526724735654
+baseline_exFLUT_common_C,10,Trading costs,-0.0014615191828252216
+baseline_exFLUT_common_C,25,Alcohol,0.017382764169645248
+baseline_exFLUT_common_C,25,Caffeine,0.10591108399284266
+baseline_exFLUT_common_C,25,Gaming,-0.052383662964969865
+baseline_exFLUT_common_C,25,Nicotine,0.26678285028388904
+baseline_exFLUT_common_C,25,Trading costs,-0.0036481873927687314

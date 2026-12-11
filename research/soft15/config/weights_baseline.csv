@@ -1,0 +1,16 @@
+ticker,sector,weight
+KO,Caffeine,0.08
+MNST,Caffeine,0.08
+SBUX,Caffeine,0.04
+CELH,Caffeine,0.05
+PM,Nicotine,0.1
+MO,Nicotine,0.08
+BTI,Nicotine,0.07
+IMBBY,Nicotine,0.05
+DEO,Alcohol,0.07
+BUD,Alcohol,0.08
+STZ,Alcohol,0.08
+ABEV,Alcohol,0.07
+FLUT,Gaming,0.05
+LVS,Gaming,0.05
+CHDN,Gaming,0.05

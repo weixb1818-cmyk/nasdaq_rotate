@@ -1,0 +1,16 @@
+ticker,sector,target_weight,score
+KO,Caffeine,0.08,72
+MNST,Caffeine,0.08,77
+SBUX,Caffeine,0.04,71
+KDP,Caffeine,0.05,70
+PM,Nicotine,0.1,88
+MO,Nicotine,0.08,92
+BTI,Nicotine,0.07,84
+IMBBY,Nicotine,0.05,77
+BUD,Alcohol,0.08,85
+STZ,Alcohol,0.08,83
+BF-B,Alcohol,0.07,87
+ABEV,Alcohol,0.07,83
+LVS,Gaming,0.05,78
+MGM,Gaming,0.05,70
+CHDN,Gaming,0.05,79

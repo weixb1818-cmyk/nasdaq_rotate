@@ -1,0 +1,10 @@
+ticker,period_end,filed,stat,value,unit,source
+FLUT,2025-12-31,2026-02-26,Sportsbook stakes,53822,USD million,https://www.sec.gov/Archives/edgar/data/1635327/000163532726000005/flut-20251231.htm
+FLUT,2025-12-31,2026-02-26,Revenue,16383,USD million,https://www.sec.gov/Archives/edgar/data/1635327/000163532726000005/flut-20251231.htm
+FLUT,2025-12-31,2026-02-26,Adjusted EBITDA,2845,USD million,https://flutter.com/media/tq3poiv3/flut-20251231-10k.pdf
+FLUT,2025-12-31,2026-02-26,Average monthly players,15.9,million,https://www.sec.gov/Archives/edgar/data/1635327/000163532726000005/flut-20251231.htm
+DKNG,2025-12-31,2026-02-13,Sportsbook handle,53553.697,USD million,https://www.sec.gov/Archives/edgar/data/1883685/000188368526000013/dkng-20251231.htm
+DKNG,2025-12-31,2026-02-13,Sportsbook net revenue margin,7.1,percent,https://www.sec.gov/Archives/edgar/data/1883685/000188368526000013/dkng-20251231.htm
+DKNG,2025-12-31,2026-02-13,Marketing and sales,1379.88,USD million,https://www.sec.gov/Archives/edgar/data/1883685/000188368526000013/dkng-20251231.htm
+DKNG,2025-12-31,2026-02-13,Adjusted EBITDA,619.987,USD million,https://www.sec.gov/Archives/edgar/data/1883685/000188368526000013/dkng-20251231.htm
+DKNG,2025-12-31,2026-02-13,Average monthly unique payers,4.0,million,https://www.sec.gov/Archives/edgar/data/1883685/000188368526000013/dkng-20251231.htm

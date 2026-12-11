@@ -1,0 +1,9 @@
+ticker,security,local_reference,ordinary_shares_per_receipt,source
+FLUT,NYSE ordinary shares,FLTR London until 2026-08-03,,https://flutter.com/investors/shareholder-information/london-stock-exchange-listing/
+IMBBY,OTCQX sponsored ADR,IMB London,1,https://www.imperialbrandsplc.com/investor-hub/shareholder-centre/managing-your-shares
+JAPAY,OTC unsponsored ADR,2914 Tokyo,0.5,https://www.adrbny.com/directory/dr-details/_jcr_content/root/drDetailsComponent.overview.overview.471105205.html
+DEO,NYSE sponsored ADS,DGE London,4,https://www.diageo.com/en/investors/shareholder-centre/adr-shares/adr-shares-faqs
+BUD,NYSE ADS,ABI Brussels,1,https://www.sec.gov/Archives/edgar/data/1668717/000119312525052976/d899194d20f.htm
+ABEV,NYSE ADS,ABEV3 B3,1,https://ri.ambev.com.br/en/informacoes-aos-acionistas/adr-program-for-foreign-investors/
+BTI,NYSE ADS,BATS London,1,https://www.bat.com/jse
+BF-B,NYSE Class B common shares,BF.B Stock Analysis API,,https://stockanalysis.com/stocks/bf-b/

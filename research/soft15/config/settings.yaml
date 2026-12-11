@@ -1,0 +1,7 @@
+as_of: '2026-12-10'
+currency: USD
+cost_bps: [0, 10, 25]
+rebalance: first_US_session_close_each_year
+minimum_60_session_median_dollar_volume: 100000
+nicotine_shock: -0.35
+all_sector_shock: -0.20

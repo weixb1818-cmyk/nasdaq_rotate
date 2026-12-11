@@ -1,0 +1,5 @@
+ticker,end,filed,metric,value,basis,source
+CHDN,2025-12-31,2026-02-25,capex,274900000,consolidated capex,https://www.sec.gov/Archives/edgar/data/20212/000002021226000025/chdn-20251231.htm
+DKNG,2025-12-31,2026-02-13,software_capex,131154000,internally developed software cash capex,https://www.sec.gov/Archives/edgar/data/1883685/000188368526000013/dkng-20251231.htm
+FLUT,2025-12-31,2026-02-26,software_capex,672000000,capitalized software and purchased intangible cash costs,https://www.sec.gov/Archives/edgar/data/1635327/000163532726000005/flut-20251231.htm
+PENN,2025-12-31,2026-02-26,capex,647700000,consolidated cash capex,https://www.sec.gov/Archives/edgar/data/921738/000092173826000008/penn-20251231.htm

@@ -1,0 +1,6 @@
+ticker,year,vendor_cash_total,issuer_annual_total,difference,source,status
+KO,2022,1.76,1.76,0.0,https://investors.coca-colacompany.com/stock-info/year-end,annual_only_match
+KO,2023,1.84,1.84,0.0,https://investors.coca-colacompany.com/stock-info/year-end,annual_only_match
+KO,2024,1.94,1.94,0.0,https://investors.coca-colacompany.com/stock-info/year-end,annual_only_match
+KO,2025,2.04,2.04,0.0,https://investors.coca-colacompany.com/stock-info/year-end,annual_only_match
+KO,2026,2.12,,,https://investors.coca-colacompany.com/stock-info/year-end,market_window_partial
