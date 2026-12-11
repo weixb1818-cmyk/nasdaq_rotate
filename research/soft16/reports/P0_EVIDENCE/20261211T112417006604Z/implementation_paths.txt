@@ -1,0 +1,11 @@
+A	research/soft16/.gitignore
+A	research/soft16/AGENTS.md
+A	research/soft16/README.md
+A	research/soft16/config/p0_reproduction_contract.json
+A	research/soft16/config/protected_files.json
+A	research/soft16/config/stage_gates.json
+A	research/soft16/src/soft16/audit.py
+A	research/soft16/src/soft16/guard.py
+A	research/soft16/src/soft16/ledger.py
+A	research/soft16/src/soft16/p0.py
+A	research/soft16/tests/test_p0.py

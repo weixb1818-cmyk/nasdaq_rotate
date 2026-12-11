@@ -1,0 +1,693 @@
+
+[2026-12-11T11:25:12.413856+00:00] ["strace", "-f", "-qq", "-e", "trace=network", "-e", "signal=none", "-e", "inject=socket,socketpair,connect,sendto,sendmsg,sendmmsg:error=EPERM", "-o", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112417006604Z/evidence/V2-A/network_1.log", "/usr/bin/python3", "-B", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/guard.py", "--dir", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112417006604Z/V2-A/v2/reports", "--dir", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112417006604Z/V2-A/.p0-runtime", "--file", "/dev/null", "--", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112417006604Z/venv/bin/python", "-B", "v2/run.py"]
+V1 exact CAGR 9.446352805037%
+
+[2026-12-11T11:25:24.879298+00:00] exit_code=0
+
+[2026-12-11T11:25:24.879959+00:00] ["strace", "-f", "-qq", "-e", "trace=network", "-e", "signal=none", "-e", "inject=socket,socketpair,connect,sendto,sendmsg,sendmmsg:error=EPERM", "-o", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112417006604Z/evidence/V2-A/network_2.log", "/usr/bin/python3", "-B", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/guard.py", "--dir", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112417006604Z/V2-A/v2/reports", "--dir", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112417006604Z/V2-A/.p0-runtime", "--file", "/dev/null", "--", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112417006604Z/venv/bin/python", "-B", "v2/check.py"]
+Verified V1 hash inputs, aligned 1,255 days, 24 weight cases, 72 portfolio cost runs, dividend anchor checks and attribution.
+
+[2026-12-11T11:25:27.303767+00:00] exit_code=0
+
+[2026-12-11T11:25:27.310258+00:00] ["strace", "-f", "-qq", "-e", "trace=network", "-e", "signal=none", "-e", "inject=socket,socketpair,connect,sendto,sendmsg,sendmmsg:error=EPERM", "-o", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112417006604Z/evidence/V2-A/network_3.log", "/usr/bin/python3", "-B", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/guard.py", "--dir", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112417006604Z/V2-A/v2/reports", "--dir", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112417006604Z/V2-A/.p0-runtime", "--file", "/dev/null", "--", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112417006604Z/venv/bin/python", "-B", "v2/report.py"]
+
+[2026-12-11T11:25:29.597245+00:00] exit_code=0
+
+[2026-12-11T11:25:29.605692+00:00] ["strace", "-f", "-qq", "-e", "trace=network", "-e", "signal=none", "-e", "inject=socket,socketpair,connect,sendto,sendmsg,sendmmsg:error=EPERM", "-o", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112417006604Z/evidence/V2-A/network_ledger.log", "/usr/bin/python3", "-B", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/guard.py", "--dir", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112417006604Z/V2-A/.p0-runtime", "--file", "/dev/null", "--", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112417006604Z/venv/bin/python", "-B", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/config/p0_reproduction_contract.json", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112417006604Z/V2-A/.p0-runtime/v2_reconstructed_trades.csv"]
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:55: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  weight=pd.read_csv(c["V2"]["weight_path"],float_precision="round_trip")
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:56: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  archived=pd.read_csv(c["V2"]["nav"],index_col="Date",parse_dates=True,float_precision="round_trip")
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:57: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  metrics=pd.read_csv(c["V2"]["metric_path"],index_col=["model","cost_bps"],float_precision="round_trip")
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/ledger.py:70: Pandas4Warning: The 'float_precision' argument is deprecated. Use the default float precision instead.
+  s=pd.read_csv(f"data/processed/{ticker}.csv",index_col="Date",parse_dates=True,
+{"max_abs_daily_nav_difference": 3.9968028886505635e-15, "max_abs_transaction_difference": 9.43689570931383e-16, "models": 24, "rows": 432}
+
+[2026-12-11T11:25:34.922871+00:00] exit_code=0

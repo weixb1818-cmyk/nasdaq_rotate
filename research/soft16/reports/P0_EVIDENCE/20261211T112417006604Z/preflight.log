@@ -1,0 +1,8 @@
+
+[2026-12-11T11:24:17.017490+00:00] ["strace", "-f", "-qq", "-e", "trace=network", "-e", "signal=none", "-e", "inject=socket,socketpair,connect,sendto,sendmsg,sendmmsg:error=EPERM", "-o", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112417006604Z/evidence/preflight_network.log", "/usr/bin/python3", "-B", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/guard.py", "--dir", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112417006604Z/preflight/writable", "--file", "/dev/null", "--", "/usr/bin/python3", "-BI", "-c", "\nimport errno, socket, sys\nfrom pathlib import Path\noutside, inside = map(Path, sys.argv[1:])\nfor family in (socket.AF_INET, socket.AF_INET6, socket.AF_UNIX):\n    try:\n        socket.socket(family, socket.SOCK_STREAM)\n    except OSError as error:\n        assert error.errno == errno.EPERM\n        print(f\"{family.name}: blocked with EPERM\")\n    else:\n        raise AssertionError(f\"{family.name} socket creation succeeded\")\ntry:\n    outside.write_text(\"outside write\")\nexcept PermissionError:\n    print(\"outside write blocked\")\nelse:\n    raise AssertionError(\"outside write succeeded\")\ninside.write_text(\"inside write allowed\")\n", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112417006604Z/preflight/must_not_exist", "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112417006604Z/preflight/writable/inside"]
+AF_INET: blocked with EPERM
+AF_INET6: blocked with EPERM
+AF_UNIX: blocked with EPERM
+outside write blocked
+
+[2026-12-11T11:24:17.128002+00:00] exit_code=0

@@ -1,0 +1,61 @@
+SOCKET CALL (<AddressFamily.AF_INET6: 10>,) {}
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112226687386Z/venv/lib/python3.12/site-packages/urllib3/util/__init__.py", line 4, in <module>
+    from .connection import is_connection_dropped
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112226687386Z/venv/lib/python3.12/site-packages/urllib3/util/connection.py", line 137, in <module>
+    HAS_IPV6 = _has_ipv6("::1")
+  File "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112226687386Z/venv/lib/python3.12/site-packages/urllib3/util/connection.py", line 126, in _has_ipv6
+    sock = socket.socket(socket.AF_INET6)
+  File "<string>", line 7, in __init__
+socket(AF_INET6, SOCK_STREAM|SOCK_CLOEXEC, IPPROTO_IP) = -1 EPERM (Operation not permitted) (INJECTED)
+REQUESTS IMPORT COMPLETE
+SOCKET CALL (<AddressFamily.AF_INET6: 10>,) {}
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112226687386Z/venv/lib/python3.12/site-packages/pip/_vendor/urllib3/util/__init__.py", line 4, in <module>
+    from .connection import is_connection_dropped
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+  File "<frozen importlib._bootstrap_external>", line 995, in exec_module
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112226687386Z/venv/lib/python3.12/site-packages/pip/_vendor/urllib3/util/connection.py", line 149, in <module>
+    HAS_IPV6 = _has_ipv6("::1")
+  File "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/.p0-work/20261211T112226687386Z/venv/lib/python3.12/site-packages/pip/_vendor/urllib3/util/connection.py", line 138, in _has_ipv6
+    sock = socket.socket(socket.AF_INET6)
+  File "<string>", line 7, in __init__
+socket(AF_INET6, SOCK_STREAM|SOCK_CLOEXEC, IPPROTO_IP) = -1 EPERM (Operation not permitted) (INJECTED)
+certifi==2026.11.20
+cffi==2.1.1
+charset-normalizer==3.5.3
+contourpy==1.4.0
+curl_cffi==0.17.1
+cycler==0.12.1
+exchange_calendars==4.13.4
+fonttools==4.69.1
+idna==3.21
+kiwisolver==1.5.1
+korean_lunar_calendar==0.4.0
+matplotlib==3.11.2
+numpy==2.5.5
+packaging==26.4
+pandas==3.1.2
+pillow==13.0.0
+pycparser==3.12
+pyluach==2.3.0
+pyparsing==3.3.3
+pypdf==7.3.1
+python-dateutil==4.0.0
+PyYAML==6.0.4
+requests==2.34.2
+toolz==1.2.0
+tzdata==2026.6
+urllib3==2.8.0

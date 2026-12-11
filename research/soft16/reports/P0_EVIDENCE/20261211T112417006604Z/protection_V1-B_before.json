@@ -1,0 +1,29 @@
+{
+  "checkpoints": {
+    "original": {
+      "branch": "research/soft15-v3-risk",
+      "diff_staged": "",
+      "diff_unstaged": "",
+      "git_changes": [],
+      "head": "6701336f74d5c82e840ee0523594e7cac8ed345c",
+      "observations": 928,
+      "path_changes": [],
+      "possible_renames": [],
+      "refs": "refs/heads/research/soft15 f1058dcdfc57b6278e658a47c3193d89a0f24a47\nrefs/heads/research/soft15-v3-risk 6701336f74d5c82e840ee0523594e7cac8ed345c",
+      "status": "?? validation/benchmark-comparison-2026-12-11/README.md\u0000?? validation/benchmark-comparison-2026-12-11/asset_correlations.csv\u0000?? validation/benchmark-comparison-2026-12-11/asset_correlations_by_year.csv\u0000?? validation/benchmark-comparison-2026-12-11/asset_correlations_spy_down_days.csv\u0000?? validation/benchmark-comparison-2026-12-11/daily_nav.csv\u0000?? validation/benchmark-comparison-2026-12-11/inputs.json\u0000?? validation/benchmark-comparison-2026-12-11/metrics.csv\u0000?? validation/benchmark-comparison-2026-12-11/mix_daily_nav.csv\u0000?? validation/benchmark-comparison-2026-12-11/mix_inputs.json\u0000?? validation/benchmark-comparison-2026-12-11/mix_metrics.csv\u0000?? validation/benchmark-comparison-2026-12-11/mix_weights.csv\u0000?? validation/benchmark-comparison-2026-12-11/mixes.py\u0000?? validation/benchmark-comparison-2026-12-11/run.py\u0000?? validation/benchmark-comparison-2026-12-11/source_comparison.csv\u0000?? validation/benchmark-comparison-2026-12-11/spy_down_day_summary.csv\u0000?? validation/long-history-2026-12-11/README.md\u0000?? validation/long-history-2026-12-11/additional_earlier_history_nav.csv\u0000?? validation/long-history-2026-12-11/etf_extended_nav.csv\u0000?? validation/long-history-2026-12-11/frozen_five_year_comparison_nav.csv\u0000?? validation/long-history-2026-12-11/input_manifest.json\u0000?? validation/long-history-2026-12-11/metrics.csv\u0000?? validation/long-history-2026-12-11/run.py\u0000?? validation/long-history-2026-12-11/soft12_extended_nav.csv\u0000?? validation/long-history-2026-12-11/soft12_sector_attribution.csv\u0000?? validation/long-history-2026-12-11/source_audit.csv\u0000"
+    },
+    "soft16": {
+      "branch": "research/soft16",
+      "diff_staged": "",
+      "diff_unstaged": "",
+      "git_changes": [],
+      "head": "3ba2dc79683e7560a11c4f3d9ec03589f13d6c27",
+      "observations": 162,
+      "path_changes": [],
+      "possible_renames": [],
+      "refs": "refs/heads/main 8a0709f687ad49361e677ba50c46955aa89c38dd\nrefs/heads/research/soft15 d1051b143297bc05b593d6ac10a7a1c2ff69a828\nrefs/heads/research/soft16 3ba2dc79683e7560a11c4f3d9ec03589f13d6c27\nrefs/remotes/origin/HEAD 8a0709f687ad49361e677ba50c46955aa89c38dd\nrefs/remotes/origin/main 8a0709f687ad49361e677ba50c46955aa89c38dd\nrefs/remotes/origin/research/soft15 d1051b143297bc05b593d6ac10a7a1c2ff69a828\nrefs/remotes/origin/research/soft16 3332ec739582f233555d95d78f0a5dd2a0c8350b",
+      "status": "?? research/soft16/reports/P0_ACCEPTANCE_REPORT.md\u0000?? research/soft16/reports/P0_BASELINE_MANIFEST.json\u0000?? research/soft16/reports/P0_ENVIRONMENT.json\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/P0_ACCEPTANCE_REPORT.md\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/P0_BASELINE_MANIFEST.json\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/P0_ENVIRONMENT.json\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/P0_INPUT_HASHES.json\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/P0_OUTPUT_HASHES.json\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/P0_PROTECTED_FILES_AUDIT.md\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/P0_V1_REPRODUCIBILITY.md\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/P0_V2_REPRODUCIBILITY.md\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/V1-A/execution.log\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/V1-A/network_1.log\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/environment_setup.log\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/failure.log\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/implementation.diff\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/implementation_paths.txt\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/preflight.log\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/preflight_network.log\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/protected_files.json\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/protection_V1-A_after.json\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/protection_V1-A_before.json\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/protection_stage_end.json\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/socket_probe_diagnosis.log\u0000?? research/soft16/reports/P0_EVIDENCE/20261211T112226687386Z/tests.log\u0000?? research/soft16/reports/P0_INPUT_HASHES.json\u0000?? research/soft16/reports/P0_OUTPUT_HASHES.json\u0000?? research/soft16/reports/P0_PROTECTED_FILES_AUDIT.md\u0000?? research/soft16/reports/P0_V1_REPRODUCIBILITY.md\u0000?? research/soft16/reports/P0_V2_REPRODUCIBILITY.md\u0000"
+    }
+  },
+  "passed": true
+}

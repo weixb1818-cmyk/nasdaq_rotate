@@ -1,0 +1,14 @@
+test_date_order (test_p0.ComparisonTests.test_date_order) ... ok
+test_duplicate_business_key (test_p0.ComparisonTests.test_duplicate_business_key) ... ok
+test_missing_and_extra_keys (test_p0.ComparisonTests.test_missing_and_extra_keys) ... ok
+test_nonfinite_rejected (test_p0.ComparisonTests.test_nonfinite_rejected) ... ok
+test_numeric_tolerance_and_strict_repeatability (test_p0.ComparisonTests.test_numeric_tolerance_and_strict_repeatability) ... ok
+test_missing_hash_input (test_p0.ProtectionTests.test_missing_hash_input) ... ok
+test_modify_delete_add_and_rename_are_detected (test_p0.ProtectionTests.test_modify_delete_add_and_rename_are_detected) ... ok
+test_network_trace_remains_fail_closed (test_p0.ProtectionTests.test_network_trace_remains_fail_closed) ... ok
+test_read_symlink_not_target (test_p0.ProtectionTests.test_read_symlink_not_target) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.005s
+
+OK

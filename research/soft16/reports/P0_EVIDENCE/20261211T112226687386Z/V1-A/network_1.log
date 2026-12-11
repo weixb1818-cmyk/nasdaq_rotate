@@ -1,0 +1,6 @@
+3807553 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=3807554, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+3807553 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=3807555, si_uid=1000, si_status=0, si_utime=6 /* 0.06 s */, si_stime=4 /* 0.04 s */} ---
+3807539 socket(AF_INET6, SOCK_STREAM|SOCK_CLOEXEC, IPPROTO_IP) = -1 EPERM (Operation not permitted) (INJECTED)
+3807675 socket(AF_INET6, SOCK_STREAM|SOCK_CLOEXEC, IPPROTO_IP) = -1 EPERM (Operation not permitted) (INJECTED)
+3807539 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=3807675, si_uid=1000, si_status=0, si_utime=102 /* 1.02 s */, si_stime=16 /* 0.16 s */} ---
+3807539 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=3807683, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---

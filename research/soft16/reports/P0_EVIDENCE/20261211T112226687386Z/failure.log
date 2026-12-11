@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/p0.py", line 546, in main
+    run_one(run_id,original,work,reference,evidence,contract,
+  File "/home/ubuntu/nas_etf/nasdaq_rotate_soft16/research/soft16/src/soft16/p0.py", line 295, in run_one
+    raise RuntimeError(f"Historical execution failed or attempted a network operation: {run_id} {script}")
+RuntimeError: Historical execution failed or attempted a network operation: V1-A run.py
