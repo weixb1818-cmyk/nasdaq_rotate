@@ -1,0 +1,27 @@
+ticker,company,sector,baseline,purity,habit,moat,pricing,thesis
+KO,Coca-Cola,Caffeine,8,8,14,15,9,全球浓缩液品牌与装瓶网络；水和果汁稀释主题
+MNST,Monster Beverage,Caffeine,8,15,13,13,8,能量饮料集中度高；借助可口可乐渠道
+SBUX,Starbucks,Caffeine,4,13,14,13,8,咖啡和会员驱动复购；门店人工与租赁负担
+CELH,Celsius Holdings,Caffeine,5,15,12,9,6,能量饮料纯度高；分销依赖及Alani并购整合
+KDP,Keurig Dr Pepper,Caffeine,0,11,14,13,8,咖啡机与胶囊复购；非咖啡饮料及并购风险
+PEP,PepsiCo,Caffeine,0,6,14,15,8,全球渠道强；零食占重要比例
+BROS,Dutch Bros,Caffeine,0,13,13,9,7,得来速咖啡扩张；门店资本需求与地理集中
+PM,Philip Morris,Nicotine,10,15,15,15,9,卷烟加IQOS及ZYN；无烟迁移与监管
+MO,Altria,Nicotine,8,15,14,14,9,美国卷烟高度集中；销量下降和定价弹性
+BTI,British American Tobacco,Nicotine,7,15,14,14,8,全球卷烟和新型尼古丁；诉讼及转型
+IMBBY,Imperial Brands,Nicotine,5,15,14,12,8,主要市场卷烟定价；OTCQX及英镑换算
+TPB,Turning Point Brands,Nicotine,0,11,13,9,6,Zig-Zag与口含尼古丁；配件和监管
+JAPAY,Japan Tobacco,Nicotine,0,13,14,13,8,全球烟草另有食品等；OTC及日元
+DEO,Diageo,Alcohol,7,15,12,15,8,全球烈酒品牌组合；去库存和高端需求
+BUD,AB InBev,Alcohol,8,14,13,15,8,全球啤酒品牌渠道；杠杆和区域政策
+STZ,Constellation Brands,Alcohol,8,15,12,13,8,墨西哥进口啤酒渠道；品牌集中
+BF-B,Brown-Forman Class B,Alcohol,0,15,12,13,8,Jack Daniels及陈酿库存；关税和资本占用
+TAP,Molson Coors,Alcohol,0,14,12,12,7,成熟北美啤酒分销；品类增长承压
+ABEV,Ambev,Alcohol,7,14,13,13,8,巴西及拉美啤酒渠道；外汇和地区集中
+FLUT,Flutter Entertainment,Gaming,5,15,13,14,7,体育博彩平台和牌照；促销与监管
+DKNG,DraftKings,Gaming,0,15,12,12,6,线上体育博彩及iGaming；营销促销和股权激励
+LVS,Las Vegas Sands,Gaming,5,12,10,15,7,澳门与新加坡牌照；旅游周期和资本开支
+MGM,MGM Resorts,Gaming,0,11,10,13,7,综合度假村及BetMGM投资；租赁负担
+WYNN,Wynn Resorts,Gaming,0,11,10,13,8,高端综合度假村；澳门及开发风险
+PENN,PENN Entertainment,Gaming,0,13,11,11,6,区域赌场与线上；租赁及平台投入
+CHDN,Churchill Downs,Gaming,5,14,12,14,8,德比赛事品牌与历史赛马博彩；项目支出和负债

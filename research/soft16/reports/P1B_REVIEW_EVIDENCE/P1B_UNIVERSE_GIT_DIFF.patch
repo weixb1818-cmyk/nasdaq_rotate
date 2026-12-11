@@ -1,0 +1,224 @@
+diff --git a/research/soft16/reports/P1B_CANDIDATE_UNIVERSE.csv b/research/soft16/reports/P1B_CANDIDATE_UNIVERSE.csv
+new file mode 100644
+index 0000000..2fd23a8
+--- /dev/null
++++ b/research/soft16/reports/P1B_CANDIDATE_UNIVERSE.csv
+@@ -0,0 +1,35 @@
++seed_symbol,observed_symbol,issuer,sample_group,discovery_tag,reason_for_example,venue,security_type,issuer_cik,scope_status,snapshot_time_raw,observed_utc,listing_url,directory_line,secondary_source,limit_scope
++KO,KO,Coca-Cola,LEGACY_REVIEW_SEED,Caffeine,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,NYSE,Common per directory,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,KO|Coca-Cola Company (The) Common Stock|N|KO|N|100|N|KO,legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++MNST,MNST,Monster Beverage,LEGACY_REVIEW_SEED,Caffeine,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,Nasdaq,Common per directory,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt,MNST|Monster Beverage Corporation - Common Stock|Q|N|N|100|N|N,legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++SBUX,SBUX,Starbucks,LEGACY_REVIEW_SEED,Caffeine,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,Nasdaq,Common per directory,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt,SBUX|Starbucks Corporation - Common Stock|Q|N|N|100|N|N,legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++CELH,CELH,Celsius Holdings,LEGACY_REVIEW_SEED,Caffeine,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,Nasdaq,Common per directory,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt,"CELH|Celsius Holdings, Inc. - Common Stock|S|N|N|100|N|N",legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++KDP,KDP,Keurig Dr Pepper,LEGACY_REVIEW_SEED,Caffeine,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,Nasdaq,Common per directory,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt,KDP|Keurig Dr Pepper Inc. - Common Stock|Q|N|N|100|N|N,legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++PEP,PEP,PepsiCo,LEGACY_REVIEW_SEED,Caffeine,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,Nasdaq,Common per directory,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt,"PEP|PepsiCo, Inc. - Common Stock|Q|N|N|100|N|N",legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++BROS,BROS,Dutch Bros,LEGACY_REVIEW_SEED,Caffeine,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,NYSE,Common class label per directory,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,BROS|Dutch Bros Inc. Class A Common Stock|N|BROS|N|100|N|BROS,legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++PM,PM,Philip Morris,LEGACY_REVIEW_SEED,Nicotine,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,NYSE,Common per directory,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,PM|Philip Morris International Inc Common Stock|N|PM|N|100|N|PM,legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++MO,MO,Altria,LEGACY_REVIEW_SEED,Nicotine,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,NYSE,UNKNOWN,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,"MO|Altria Group, Inc.|N|MO|N|100|N|MO",legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++BTI,BTI,British American Tobacco,LEGACY_REVIEW_SEED,Nicotine,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,NYSE,ADR,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,"BTI|British American Tobacco  Industries, p.l.c. Common Stock ADR|N|BTI|N|100|N|BTI",legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++IMBBY,IMBBY,Imperial Brands,LEGACY_REVIEW_SEED,Nicotine,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价。发行人披露为有赞助ADR，1 ADR对应1普通股；不计入交易所首批。,OTCQX,ADR,UNKNOWN,OTC_REFERENCE_ONLY,2026-12-11,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt ; https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,NO_MATCH_IN_U01_AND_U02,https://www.imperialbrandsplc.com/investor-hub/shareholder-centre/managing-your-shares,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++TPB,TPB,Turning Point Brands,LEGACY_REVIEW_SEED,Nicotine,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,NYSE,Common per directory,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,"TPB|Turning Point Brands, Inc. Common Stock|N|TPB|N|100|N|TPB",legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++JAPAY,JAPAY,Japan Tobacco,LEGACY_REVIEW_SEED,Nicotine,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价。存托行及BNY目录可核对非赞助ADR，1 ADR对应0.5普通股；不计入交易所首批。,OTC,ADR,UNKNOWN,OTC_REFERENCE_ONLY,2026-12-11,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt ; https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,NO_MATCH_IN_U01_AND_U02,https://depositaryreceipts.citi.com/adr/guides/unsponlink.aspx?Link=PDF&region=ASIA#page=15,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++DEO,DEO,Diageo,LEGACY_REVIEW_SEED,Alcohol,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价。目录标签为Common Stock；发行人FAQ核对NYSE的ADS，1 ADS对应4普通股；交易权利和历史时点另核。,NYSE,ADS,0000835403,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,DEO|Diageo plc Common Stock|N|DEO|N|100|N|DEO,https://www.diageo.com/en/investors/shareholder-centre/adr-shares/adr-shares-faqs,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++BUD,BUD,AB InBev,LEGACY_REVIEW_SEED,Alcohol,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,NYSE,ADR,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,BUD|Anheuser-Busch Inbev SA Sponsored ADR (Belgium)|N|BUD|N|100|N|BUD,legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++STZ,STZ,Constellation Brands,LEGACY_REVIEW_SEED,Alcohol,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,NYSE,Common per directory,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,"STZ|Constellation Brands, Inc. Common Stock|N|STZ|N|100|N|STZ",legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++BF-B,BF.B,Brown-Forman Class B,LEGACY_REVIEW_SEED,Alcohol,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价。旧供应商代码BF-B映射目录BF.B；与BF.A为同企业两种证券，不能重复计企业。,NYSE,Class B common,0000014693,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,BF.B|Brown Forman Inc Class B Common Stock|N|BF.B|N|100|N|BF.B,https://investors.brown-forman.com/investors/stock-information/stock-quote/default.aspx,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++TAP,TAP,Molson Coors,LEGACY_REVIEW_SEED,Alcohol,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,NYSE,Common class label per directory,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,TAP|Molson Coors Beverage Company Class B Common Stock|N|TAP|N|100|N|TAP,legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++ABEV,ABEV,Ambev,LEGACY_REVIEW_SEED,Alcohol,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,NYSE,ADS,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,ABEV|Ambev S.A. American Depositary Shares (Each representing 1 Common Share)|N|ABEV|N|100|N|ABEV,legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++FLUT,FLUT,Flutter Entertainment,LEGACY_REVIEW_SEED,Gaming,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价。发行人报告英国挂牌和交易自2026-08-03 07:00英国时间取消，仍按各时点分别登记证券。,NYSE,Ordinary shares,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,FLUT|Flutter Entertainment plc Ordinary Shares|N|FLUT|N|100|N|FLUT,https://flutter.com/investors/shareholder-information/london-stock-exchange-listing/,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++DKNG,DKNG,DraftKings,LEGACY_REVIEW_SEED,Gaming,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,Nasdaq,Common class label per directory,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt,DKNG|DraftKings Inc. - Class A Common Stock|Q|N|N|100|N|N,legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++LVS,LVS,Las Vegas Sands,LEGACY_REVIEW_SEED,Gaming,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,NYSE,Common per directory,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,LVS|Las Vegas Sands Corp. Common Stock|N|LVS|N|100|N|LVS,legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++MGM,MGM,MGM Resorts,LEGACY_REVIEW_SEED,Gaming,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,NYSE,Common per directory,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,MGM|MGM Resorts International Common Stock|N|MGM|N|100|N|MGM,legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++WYNN,WYNN,Wynn Resorts,LEGACY_REVIEW_SEED,Gaming,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,Nasdaq,Common per directory,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt,"WYNN|Wynn Resorts, Limited - Common Stock|Q|N|N|100|N|N",legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++PENN,PENN,PENN Entertainment,LEGACY_REVIEW_SEED,Gaming,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,Nasdaq,Common per directory,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt,"PENN|PENN Entertainment, Inc. - Common Stock|Q|N|N|100|N|N",legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++CHDN,CHDN,Churchill Downs,LEGACY_REVIEW_SEED,Gaming,SOFT 15 原26家冷启动审查线索，未来按统一条件检验，不继承历史评价,Nasdaq,Common per directory,UNKNOWN,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt,"CHDN|Churchill Downs, Incorporated - Common Stock|Q|N|N|100|N|N",legacy Git 7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv,旧名单的26条审查线索，非全市场、非正式股票池；未开展公司深研
++COST,COST,Costco Wholesale,DISCLOSURE_SAMPLE,付费会员零售,会员续费公式和带accession的现金流字段；检验续费披露能回答什么,Nasdaq,Common per directory,0000909832,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt,COST|Costco Wholesale Corporation - Common Stock|Q|N|N|40|N|N,https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm,编辑指定的披露和格式测试，非随机、非全市场、无投资资格或优先级
++PG,PG,Procter & Gamble,DISCLOSURE_SAMPLE,日用消耗品,可核对量、价格、结构披露；检验其能否拆到同规格实际售价,NYSE,Common per directory,0000080424,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,PG|Procter & Gamble Company (The) Common Stock|N|PG|N|100|N|PG,https://www.sec.gov/Archives/edgar/data/80424/000008042426000011/pg-20251231.htm,编辑指定的披露和格式测试，非随机、非全市场、无投资资格或优先级
++CHWY,CHWY,Chewy,DISCLOSURE_SAMPLE,计划补货零售,Autoship账户销售口径；检验预约补货与成熟队列复购的差异,NYSE,Common class label per directory,0001766502,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,"CHWY|Chewy, Inc. Class A Common Stock|N|CHWY|N|100|N|CHWY",https://www.sec.gov/Archives/edgar/data/1766502/000176650226000034/chwy-20260201.htm,编辑指定的披露和格式测试，非随机、非全市场、无投资资格或优先级
++PLNT,PLNT,Planet Fitness,FORMAT_SAMPLE,付费服务会员及加盟,用申报入口验证会员、加盟与企业收入边界，成熟留存仍需核证,NYSE,Common per directory,0001637207,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,"PLNT|Planet Fitness, Inc. Common Stock|N|PLNT|N|100|N|PLNT",https://www.sec.gov/Archives/edgar/data/1637207/000163720726000011/plnt-20251231.htm,编辑指定的披露和格式测试，非随机、非全市场、无投资资格或优先级
++ROL,ROL,Rollins,FORMAT_SAMPLE,住宅周期性服务及商用服务,检验混合住宅与商用业务能否拆分，合同续期和现金能否审计,NYSE,Common per directory,0000084839,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,"ROL|Rollins, Inc. Common Stock|N|ROL|N|100|N|ROL",https://www.sec.gov/Archives/edgar/data/84839/000008483926000008/rol-20251231.htm,编辑指定的披露和格式测试，非随机、非全市场、无投资资格或优先级
++ORLY,ORLY,O'Reilly Automotive,FORMAT_SAMPLE,车辆维护与售后渠道,检验同户和同车辆需求的区别，以及零售和专业客户渠道是否可分,Nasdaq,Common per directory,0000898173,LISTING_TEST_ONLY,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt,"ORLY|O'Reilly Automotive, Inc. - Common Stock|Q|N|N|100|N|N",https://www.sec.gov/Archives/edgar/data/898173/000089817326000009/orly-20251231x10k.htm,编辑指定的披露和格式测试，非随机、非全市场、无投资资格或优先级
++BF.A,BF.A,Brown Forman Class A,SECURITY_CONTROL,多类别控制,同企业多类别的去重控制，保留不同证券原标签,NYSE,Common class label per directory,0000014693,DUPLICATE_ISSUER_CONTROL,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,BF.A|Brown Forman Inc Class A Common Stock|N|BF.A|N|100|N|BF.A,https://investors.brown-forman.com/investors/stock-information/stock-quote/default.aspx,仅身份排除或去重对照，非研究候选
++SPY,SPY,State Street SPDR S&P 500 ETF Trust,SECURITY_CONTROL,ETF排除控制,检查原目录ETF标志，基金份额只作排除验证,NYSE Arca,ETF,UNKNOWN,ETF_EXCLUSION_CONTROL,1211202609:31,2026-12-11T14:47:19+00:00,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,SPY|State Street SPDR S&P 500 ETF Trust|P|SPY|Y|40|N|SPY,https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt,仅身份排除或去重对照，非研究候选
+diff --git a/research/soft16/reports/P1B_DATA_AVAILABILITY.csv b/research/soft16/reports/P1B_DATA_AVAILABILITY.csv
+new file mode 100644
+index 0000000..64bfcd8
+--- /dev/null
++++ b/research/soft16/reports/P1B_DATA_AVAILABILITY.csv
+@@ -0,0 +1,11 @@
++record_id,metric,metric_ids,definition,source_ids,availability,history,frequency,historical_timestamp,fees,proxy,proxy_bias,evidence_limit,verification
++M01,家庭级复购,HB01 HB02 HB03,同一可观察家庭于固定窗口再购品类或品牌的比例与频次，分母须可追踪,U10 U11 U12 U13 U32,可验证公开短窗方法；长期品牌微观样本UNKNOWN,FoodAPS-1为2012-04至2013-01入户，每户7天；BLS日记每户两周；Homescan文档自2004起,FoodAPS为历史波次，BLS按年度发布；Homescan年更新且有滞后,调查事件日期与释放时点要分开，家庭长面板样本未取得,短窗公开；Homescan订阅及授权，无采购,短窗家庭品类支出、品类销量稳定,渠道漏报、囤货和短窗截尾改变队列。品类复购不能替代品牌复购和自动性,P1-A E1仅限原观测，代理E3,公开调查文档及限制已核，未试跑长期品牌队列
++M02,客户留存,HB04 HB05,成熟可追踪队列在后窗仍购买的比例，另记录同可及选择条件下的重复品牌选择,U07 U08 U10 U11,有限，个别会员续费原文可核，跨公司成熟队列UNKNOWN,COST已核FY2026一份；CHWY已定位FY2025口径。行业连续覆盖UNKNOWN,部分企业年报或季报，频率按实际披露,SEC有报告期、acceptance和accession，企业队列有效期以原文为准,SEC公开，原始顾客数据可能需许可或不公开,会员续费、同店销售或Autoship销售占比,COST有到期滞后及排除规则；Autoship客户全部订单收入无同批次分母；收入增长可由提价或扩店造成,经核原文记录发行人披露，独立验证前品牌留存未证实,详细查到续费与自动购披露，不据此横向排列
++M03,替代品可及性,HB05 HB07 HB09 HB10,当次选择所面对的近似替代品在相同地点、时间、功能与价格条件下真实可购买,U10 U12 U31 U32,UNKNOWN，未获得可联结的买家与可用备选集合,公开FoodAPS历史有门店环境；RMS文档自2006，受限，无完整实时库存,FoodAPS调查波次；RMS门店周级观测，按年度释出,可定位观测周及调查期，实时在架和发布版本未知,公开地理或统计免费，SKU与家庭匹配需授权，其他缺口可能不可购得,渠道上架、门店距离、同店销量或陈列,零销量可能由缺货或需求弱造成，公开目录不能证明历史在架或个人可达性,有定义的渠道变量可为E3，真实选择集保持UNKNOWN,公开档案与RMS文档已核，未取得同观测键
++M04,标准单位成交净价,PR01 PR09,固定SKU、规格、渠道与市场，扣折扣、返利、退货、分清税后的标准单位净实现价，另存消费者实付,U09 U11 U14 U31 U35,UNKNOWN，BLS公开方法和部分均价，企业净价未核验,BLS因条目而异，未核精确起点；RMS自2006且最新可用年依授权,BLS月度；RMS原观测周级，数据包年度更新,报表时点可定位，价格来源必须有当时有效周及释放版本,BLS免费，零售扫描受限；厂商返利条款通常不公开,零售均价、CPI、报告price/mix,包装收缩、渠道、扣减项及税制变化扭曲价格；零售实付与企业净价有差,E3价环境，PR01对缺失的数据不评分,未取得双边交易及返利记录
++M05,销量与价格增长拆分,PR02 PR03 PR04 PR10,同范围同规格下可比销量变化净价变化和组合及汇率并购的收入桥,U09 U16 U22,部分可得，申报示例见量价结构叙述；同SKU桥UNKNOWN,P&G已核截至2025-12-31申报季；逐公司更早覆盖UNKNOWN,季度或年度视披露，按财务周期,公告时点与报告期可存，修订要保留版本,申报免费，细项面板可能付费,管理层有机增长桥或固定类别CPI,报告中volume、price/mix与商品级口径不同；可行时须勾稽并隔离FX及收购,事实为披露口径，无法独立勾稽时保持E3/E4,已核公开披露路径，未建立各公司价格量桥
++M06,价格弹性,PR05 PR06,在可信对照下估计自品或竞品净价变化对可比销量对数变化的影响,U14 U31 U33 U35,UNKNOWN，无免费可识别的跨企业估计,RMS自2006文档可见；适用识别窗和行业覆盖UNKNOWN,零售周级；可信事件研究个案，无统一更新,要同时记录事件生效、价格观测及公开时点,行业研究方法可公开，微观数据授权且独立识别成本高,同品类均价与总销量的相关性,共同冲击、促销、季节、选择偏差和反向因果。品类弹性不能移作公司自身弹性,描述性相关可记E3，因果检验待核,无真实对照的净价和销量面板，本轮不估
++M07,市场份额,PR08,同市场、渠道、品类、单位与期间内品牌销量除以市场全部销量,U15 U20 U31,部分，官方行业集中度或分母可查，品牌全国份额UNKNOWN,2022 Economic Census选定行业，其他发布年逐表核；RMS自2006,Economic Census五年一次，RMS年更新,统计年份与实际表发布日可分开；通知留原时点,官方免费，品牌扫描授权,NAICS行业集中度、公开公司收入除可比行业销售,机构、集团、零售份额和品牌不是同一对象，无匹配渠道和分母时停,行业统计仅对原计量为E1，品牌份额代理E3,官方表定位可浏览，主机403，未下载品牌市场
++M08,自由现金流,CF01 CF02 CF03 CF05 CF06,按同实体同口径以经营现金流扣已付资本支出，并区分租赁、营运资本及持续支出,U05 U06 U16 U22 U34,可得示例，COST标准标签已取，分部FCF或普遍标准化UNKNOWN,COST两原始字段的最早期末2008-08-31，最晚2026-08-30；全体覆盖UNKNOWN,季度或年度申报；SEC接口跟随申报更新,按accession、filing、accepted及原端点复核；同财年重述单列,EDGAR免费，原附注可有本机访问限制,CFO减CapEx是可重算简式，无法代替可自由分配现金,维持性开支、分类、折旧口径、分部范围和供应商融资影响可比性,报表原值E1，可重算结果标记为派生,实取COST JSON，验证两标签在FY2026的原申报均出现
++M09,投入资本回报ROIC,CF07 CF08 CF09,按P1-A可比税后经营利润除以平均投入资本，增量单列并核租赁、现金、商誉与债务,U05 U06 U16 U22,可尝试派生；统一ROIC与分部序列UNKNOWN,样本标准标签历史长度不一。资产、营业利润最早期末2008-08-31，租赁负债流动项最早2019-11-24,季度或年度，估计窗口须锁定,财期、申报、修订可存，不代表未披露的调整当时已知,报表免费，综合数据和标准化商业产品可能付费,ROA、营业利润率或未调整计算,不能替代投入资本，经营租赁和并购改变比较，负或近零分母不能排序,报表原值E1，ROIC定义和可比性另验,只验证部分分子和分母字段的实际可用性，未计算ROIC
++M10,品牌溢价,HB08 HB05 PR01,同规格、同渠道、同市场、同期对可比替代品牌的净价差比例，结合留存判读,U10 U11 U14 U31 U35,UNKNOWN，未取得匹配同质量同规格与净价序列,品牌序列UNKNOWN；RMS文档自2006，BLS公开规格为各序列,匹配数据通常周级，公开价格序列多为月度,要记录价格、促销、上架与披露可得时间，未取得,公开平均价免费，品牌与促销面板授权,标价差、同品类均价、管理层高端化声明,价格差可来自品质、包装、份量、渠道和短期促销；高标价无销量不能说愿付,仅有公开价格环境时E3，精确品牌溢价UNKNOWN,核验来源能力，未计算品牌溢价
+diff --git a/research/soft16/reports/P1B_RECOMMENDATION.md b/research/soft16/reports/P1B_RECOMMENDATION.md
+new file mode 100644
+index 0000000..1b62aa7
+--- /dev/null
++++ b/research/soft16/reports/P1B_RECOMMENDATION.md
+@@ -0,0 +1,46 @@
++# SOFT 16 P1-B 实施建议
++
++**Round B · 技术建议 PASS · 建议申请有边界的正式 P1-B**
++
++值得继续验证候选发现流程。交易所身份、部分可解释经营披露和申报现金流可以用公开数据连接。本轮没有证据支持直接推断某家公司具有可持续定价权、优于 XLP 或应进入组合。建议先确认哪些业务问题可以在下一阶段得到足以改变纳入或排除决定的证据。 [发现报告](P1B_UNIVERSE_FEASIBILITY.md) · [有限核验样本](P1B_CANDIDATE_UNIVERSE.csv) · [可得性矩阵](P1B_DATA_AVAILABILITY.csv)
++
++## 方案比较
++
++下表工时为当前主机、小批量公开数据和本地交付的估算。范围扩大、访问障碍或增加人工核证会增加时间。
++
++| 方案 | 研究成本 | 候选发现能力 | 数据可行性 | 主要遗漏或偏差 | 预期决策价值 |
++|---|---|---|---|---|---|
++| **A 原四行业** | 较低，约 4–8 小时验证现有行业和身份入口 | 可核对旧候选与产品划分，易漏掉定期服务、必需维护和主动续费业务 | 冻结的 26 条线索可重现。企业留存、净价和品牌份额缺口仍在。部分公司还有 OTC 或海外身份难题 | 行业先验和熟悉度容易加重，加总行业数据掩盖企业获利 | 适合历史线索对照及反证。单独使用难回答是否存在四行业之外可核查的生意 |
++| **B 广泛开放美国消费候选宇宙** | 较高且难预测，首轮准备估计至少 16 小时，后续摘要和身份确认随范围增加 | 理论覆盖较广，可能发现分类边缘或较少研究的消费企业 | 目录已实取，全市场 SEC 映射主机 403，免费完整 GICS 成员映射和历史上市覆盖尚未确认。经营指标仍不统一 | 生存者、标签、公司字号及新旧资料混杂；名单越大，缺失误判越多 | 若未来能建立便宜可审计的成员和分类映射，适合做漏检对照；当前额外成本主要换来更多待核名称 |
++| **C 以经营模式和可核对披露做跨行业发现** | 中等，限量验证约 6–9 小时，包括人工复核估计 2–3 小时 | 可找到依靠重复消耗、续费、计划补货、分销便利或服务关系的经营模式。业务门槛对同类企业一致 | COST、CHWY、PG 证明披露口径存在明显区别；单公司现金字段和目录可读。H1/H2 的关键微观数据仍有限 | 易偏向披露较好的公司、大公司或措辞一致者。非标准合同和低披露业务可能被漏检 | 当前最能验证继续研究的价值。A 作为对照，B 的目录只作为发现框架及漏检抽查，控制全量成本 |
++
++**推荐 C 的最小验证版本。** 建议先从两类证据较明确的经济场景切入，即有定义明确的续费或补货行为、可解释量价和现金桥的持续消耗商品。定期服务和渠道便利可用于挑战发现流程的遗漏。较有价值的对象应能清楚说明谁付钱、为什么重复、现金由哪层获得，并至少指向一个可独立核对的问题。行业和公司选择均无配额，原 26 条线索使用同一证据规则。A 的先验过窄，B 的身份与分类成本目前超前于可验证的经营问题。
++
++## 建议的最小正式工作
++
++| 顺序 | 拟议工作、数据与决策 | 谁能做 | 工时 |
++|---|---|---|---|
++| 1 锁定身份与时点 | 经理批准交易所边界、OTC 留档规则、当前观察日和允许的数据入口。用已取 Nasdaq Trader 两份目录及 SEC 公开映射的合规路径，逐条记录成功、范围外与失配。保留目录原行、版本与哈希。点时过滤按证据首次公开与证券生效时间，只有日期无时刻时按 P1-A 从后续可交易时段使用。现有目录不用于历史回填 | Codex 自动解析和去重检查，人工核 ADR、受益权类别、合并、跨境及 SEC 映射冲突 | 1.5–2 小时 |
++| 2 透明发现 | 预先固定经营模式字典、同义词及数据需求。对 SIC/NAICS 和 10-K 第 1 项或 20-F 业务说明只用作发现入口。记录会员、续费、补货、消费包装、维护合同或渠道等具体文本定位。保留旧 26 条和非核心分类的挑战样本，统一记录纳入理由与不确定性。按是否有可核查问题和经济范围复核，不读取历史股价、不使用历史组合结果 | Codex 半自动找原件与字段，人工核定消费占比、有效替代、品牌行为及披露语言。缺失不当成失败或优势 | 2–3 小时 |
++| 3 核验关键链接 | 优先验证少量实际原申报与结构化现金字段的联接。单位、scope、filing、acceptance 和修订留明细。对于续费、量价、渠道各选有明确定义的代表性问题，记录当前直接证据、代理、未验证假设和缺失，不做公司深研 | Codex 自动抽取可复算财务字段、半自动定位 KPI 话术；经理复核证据等级和能否改变后续选择 | 1.5–2 小时 |
++| 4 复现与决定 | 用相同输入重复生成身份与处理状态，检查缺失是否影响结论、非核心类别是否误漏、是否存在成果会改变 P1-C 的决策。向经理交付证据缺口、失败记录和停止建议 | Codex 校验与归档，经理决定继续、缩小或停止 | 1–2 小时 |
++
++本地公开数据采购预计 **0 元**，仅估计以上直接工时。缺许可证、交易净价保密或历史主档受限时没有采购假设。需要网络时申请明确数据范围，遵守源站访问条款，无批准凭据则继续使用公开接口与可共享证据。
++
++获批后建议新增 `reports/P1B_EXECUTION_SCOPE.md`、`reports/P1B_SECURITY_IDENTITY_CHECK.csv`、`reports/P1B_DISCOVERY_EVIDENCE.csv`、`reports/P1B_EXECUTION_DECISION.md` 及小规模原件与失败日志 `reports/P1B_EXECUTION_EVIDENCE/`。拟议命令只需标准库 CSV/JSON/哈希脚本和 Git 差异核验，实际执行权限需在审批时注明。四份 A/B 文件与旧研究资料作为可追溯基准保留。
++
++## 验收与停止
++
++- **身份通过条件。** 所有用于实质讨论的试验记录都有可复核的交易所或场外证据、企业标识、时间、证券类型、去重理由与可定位来源。不合格者单列。能重放给定观察日的处理结果即可评估发现流程。缺完整退市和历史有效期时保持当期研究，停止历史宇宙结论。
++- **证据通过条件。** 至少存在可由公开证据回答、结果可能改变下一阶段是否深入研究的明确问题。每个此类问题都能追到原文、有效时间、覆盖、分母及缺失项。比较公用条件下的相反证据。基础 FCF 在同口径下可算，ROIC 须看分母与调整，家庭级长队列、真实可及性、企业净价、因果弹性、净品牌溢价在缺合格数据时保持 UNKNOWN。
++- **局部停机。** 延期、反爬限制、失配和条款问题记录后，允许批准范围内用一个官方替代路径核对。仍缺经营范围、分母、时间或原始来源的条目停止，有证据的其他条目保留。依赖消费者伤害或妨碍退出的优势主张按 P1-A 停止。
++- **整体停机。** 若在批准的时间预算内无法建立可复核身份，或发现的商业问题只有宣传、间接代理或无法查证的数据，建议缩小范围或停止，不把样本扩大、模型打分或回测作为补救。点时数据不足只允许进入合法的当前商业证据讨论，不能恢复历史投资结论。
++
++## 需要项目经理决定
++
++1. 是否批准按 C 做正式 P1-B 的限量验证，A 和 B 分别只承担旧样本复核和漏检挑战。
++2. 是否接受首批以美国全国性证券交易所经营证券为主，OTC 单列留档，历史退市样本待另行资格验证。
++3. 是否批准上述工时、公开访问源和拟议路径，以及证据不足即停止对应路线的规则。
++4. 是否同意只有在来源与结论都可能改变纳入决策时，另行授权公司深研。
++
++Round A 与 Round B 完成后由项目经理独立审批。P1-C、P1-D 及 P2–P7 状态以当前门禁为准。 [阶段门禁](../config/stage_gates.json)
+diff --git a/research/soft16/reports/P1B_UNIVERSE_FEASIBILITY.md b/research/soft16/reports/P1B_UNIVERSE_FEASIBILITY.md
+new file mode 100644
+index 0000000..6036f64
+--- /dev/null
++++ b/research/soft16/reports/P1B_UNIVERSE_FEASIBILITY.md
+@@ -0,0 +1,108 @@
++# SOFT 16 P1-B 美国上市消费企业候选宇宙可行性
++
++**Round A · Discovery · 2026-12-11**
++
++基准是 GitHub `research/soft16` 的最新提交 `807f3dee23d27e58b0a4ee8fdff3d1289d23734c`。已读治理规则、修订章程、门禁和 P1-A 四份冻结文档。章程与机器门禁一致，P0 和 P1-A 已通过，正式 P1-B 执行授权为空，P1-C/P1-D 和 P2–P7 均阻塞。验收报告保留早于最新门禁变更的审阅记录，当前批准状态由后续章程与门禁记录。本轮用户授权 Discovery、Planning 和少量可行性核验。 [基准提交](https://github.com/weixb1818-cmyk/nasdaq_rotate/commit/807f3dee23d27e58b0a4ee8fdff3d1289d23734c) · [章程](../PROJECT_CHARTER.md) · [门禁](../config/stage_gates.json) · [治理规则](../AGENTS.md)
++
++当前基准分支保有 P0、P1-A 和原纳指 ETF 研究材料，未发现正式消费候选宇宙。先前本机的 `025c637ee139ce0d737a0e9aa4a26ed44bd56776` 为四行业规划支线。本研究以修订章程为准，未将该支线的行业限制或拟议工作包带入新基准。
++
++## 候选宇宙定义与身份规则
++
++建立两层记录。企业层以报告主体、主营业务、消费需求传导路径和有效日期为键。证券层保留交易场所、交易代码、原证券名、份额类别、与标的的比例、挂牌生效或终止时点及关联发行人。CIK 是报告主体线索，证券级身份还须核对申报封面、交易所与公司行动。当前仅试读快照，历史资格需另行验证。 [Nasdaq Trader 字段定义](https://www.nasdaqtrader.com/Trader.aspx?id=SymbolDirDefs) · [SEC 映射说明](https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data)
++
++| 情形 | 建议范围与处理 |
++|---|---|
++| 美国上市经营企业 | 候选起点为当前美国全国性证券交易所目录中的经营性普通股或 ADS。消费必需、可选消费用于拓宽入口。用业务分部和客户证据复核分类，纳入其他行业中可说明消费者付费或消费需求传导的业务 |
++| ADR/ADS 和海外发行人 | 首批仅考虑美国交易所挂牌证券。核对存托协议、发行人、经济权益、比例、费用、标的交易地和历史事件。OTC 另立覆盖记录。原研究的 IMBBY 和 JAPAY 各有存托证据，均在本次交易所主目录未命中 |
++| 双重上市、多类股份 | 保留全部相关证券标识，企业研究只计一次。BF.A 和 BF.B 为两类；旧 BF-B 经映射为 BF.B。DEO 的目录文本标作普通股，发行人披露是 ADS，证实需要查原文。FLUT 的英国退出日期作为身份变化样例 |
++| ETF、基金、债券及 SPAC | 把现存 ETF、基金、优先股、债券、认股权证、单位及壳公司保留在排除记录。SPAC 在完成合并、交易资格生效和公开经营报告可用后才重新评价。目录标志与申报封面交叉核验 |
++| 退市、并购、改名或转板 | 当期发现仅用当期版本，后续历史重建需保存证券生效起止、原代码、前后主体与交易资格。用 Form 25、8-K Item 2.01、外资适用披露、交易所与发行人公告对账。若无法同时恢复退市与旧证券身份，不提出历史覆盖或无幸存者偏差结论 |
++| 美国交易地与消费地区 | 美国上市和美国消费者收入是不同字段。外资、地区混合、渠道和企业客户占比未能验证时保留 UNKNOWN。行业分类以业务可核查范围为准 |
++
++身份例证来源 [Brown-Forman 股份类别](https://investors.brown-forman.com/investors/stock-information/stock-quote/default.aspx) · [Diageo 存托份额](https://www.diageo.com/en/investors/shareholder-centre/adr-shares/adr-shares-faqs) · [Flutter 退市公告](https://flutter.com/investors/shareholder-information/london-stock-exchange-listing/) · [Imperial Brands ADR](https://www.imperialbrandsplc.com/investor-hub/shareholder-centre/managing-your-shares) · [BNY JAPAY 存托资料](https://www.adrbny.com/directory/dr-details.471105205.html) · [SEC Form 25](https://www.sec.gov/files/form25.pdf) · [SEC Form 8-K](https://www.sec.gov/about/form8-k.pdf) · [SEC SPAC 披露指引](https://www.sec.gov/rules-regulations/staff-guidance/disclosure-guidance/disclosure-special-purpose-acquisition)
++
++## 有限样本实际核验
++
++- Nasdaq Trader 两份文件从主机成功读取，尾标均为 `1211202609:31`，保留原格式。共 13,330 条目录行，其中 5,604 条 Nasdaq、7,726 条其他交易所目录记录。原行包含基金、股份类别及其他证券，不能解释成上市经营公司数量，也不是历史挂牌档案。
++- 从冻结 V1 `7e292412ab7dd4b5a650c55f73ca86d253002f15:config/universe.csv` 读取全部 26 条候选线索，仅取名称、旧代码和旧类目。24 条可与交易所目录匹配，IMBBY 和 JAPAY 作为 OTC 边界对照。另加入 6 个预先点名的披露或商业模式示例及 2 个证券身份对照，共 34 行，目录命中 32 行。样本是流程验证，编辑选例、覆盖不完整，没有随机性、评级、排序或入池资格。 [样本及原始目录行](P1B_CANDIDATE_UNIVERSE.csv)
++- SEC 全市场证券关联 JSON 主机返回 403，浏览渠道可以验证公开内容和接口说明。单公司 `data.sec.gov` 两个请求成功。从 Costco 的 `submissions` 验证 CIK、交易所与 `0000909832-26-000093`，报告期末 2026-08-30，申报日 2026-10-07，接收时间 `2026-10-07T01:13:15.000Z`。同 accession 的经营现金流与资本开支标签均有字段。此试验确认点时原值路径，不证明全市场映射、本地批量请求或分部字段可用。 [SEC 接口说明](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) · [示例申报](https://data.sec.gov/submissions/CIK0000909832.json) · [示例结构化字段](https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json)
++
++## 持续需求如何落到可研究的商业模式
++
++| 模式入口 | 要问的经济问题 | 优先寻找的可复核锚点 | 无法据此推断 |
++|---|---|---|---|
++| 可标准化消耗品或耗材 | 习惯停留在品类还是留在品牌？提价后标准销量和利润如何？ | 同范围量价桥、可替代品、促销及贡献利润；日用品、重复补货产品和原四行业分别适用 | 出货频仍、名义收入上涨不足以证明同户留存与定价力 |
++| 付费会员及订阅 | 同一队列是否续费？收费增加是否由客户选择与价值提供支撑？ | 明确定义、观察窗和分母的续费或存量客户桥，再对照收费、取消条件、营销和现金 | 活跃账户、自动续费、总会员收入无法单独度量可自由退出后的忠诚 |
++| 定期服务和必要更换 | 自愿重复合同、质量、网络便利如何影响续签？B2B 或渠道经营能否拆分？ | 合同到期与条款、客户构成、复购分母、服务成本及维持资本开支 | 合同短期锁定、车龄或住宅存量只能说明潜在需求 |
++| 分销渠道与复购零售 | 可及性或服务便利能否吸引并保住客户，以及利润流向哪一层？ | 店型、渠道费用、库存和分部现金桥，验证同条件替代与比较边界 | 同店销售、网点数或品牌知名度不能识别切换意愿 |
++| 强监管与潜在伤害业务 | 收入在正常合规经营和消费者保护下是否可持续？ | 法规时点、牌照条件、赔付及财务敞口，同法域可比较分母 | 依赖、脆弱消费者收入及阻碍退出不得算竞争优势 |
++
++首轮文档发现三个不同的披露锚点。Costco 报告中的会员续费有可查定义，包含观察滞后和排除项，覆盖该公司的会员口径。Chewy 的 Autoship 客户销售涵盖符合其定义的客户的其他订单，不能重建成熟队列留存。P&G 申报同时有量、价和产品或地理结构叙述，未见足以重建厂商同 SKU 净价的原始交易。这些都是对披露存在及口径的核验，独立验证与因果推断尚未完成。 [Costco 10-K](https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm) · [Chewy 10-K](https://www.sec.gov/Archives/edgar/data/1766502/000176650226000034/chwy-20260201.htm) · [P&G 10-Q](https://www.sec.gov/Archives/edgar/data/80424/000008042426000011/pg-20251231.htm)
++
++## 数据边界、遗漏与证据资格
++
++[数据可得性矩阵](P1B_DATA_AVAILABILITY.csv)逐条列十项指标的定义、来源、核验、跨度、频率、发布时点、费用和代理偏差。公开财报对公司级基础现金流的支持较强，对标准化 ROIC 需要财务桥和附注。长期家庭级品牌复购、真实选择集、厂商净价、价格弹性和同规格品牌净溢价在本轮均未取得合格公开数据，保持 UNKNOWN。短期家庭调查可描述购买事件。NIQ 文档显示存在长期家庭面板和零售扫描数据，两者需要资格及许可，且零售价格通常不足以推断厂商返利。 [P1-A 证据要求](P1A_EVIDENCE_REQUIREMENTS.md) · [FoodAPS 背景](https://www.ers.usda.gov/data-products/foodaps-national-household-food-acquisition-and-purchase-survey/background) · [NIQ Homescan](https://kiltsdata.chicagobooth.edu/docs/datasets/niq-homescan-panel/) · [NIQ RMS](https://kiltsdata.chicagobooth.edu/docs/datasets/niq-rms-scanner/)
++
++GICS 公开方法有助于理解消费分类，项目未确认免费全市场标签授权。NAICS 是经营活动口径；SEC 的 SIC 或原申报文本可用于可重复的初筛线索，分部和多业务集团仍要复核，不能依赖单一代码。目录漏掉 OTC、早已退市的公司及历史版本，披露丰富者也会更易出现。对遗漏用来源挑战流程检查，如以事先定义的同义词、非核心分类和旧名单复核调查入口。记录无匹配、业务拆分失败、披露不足及真正排除，避免把静态清单回填过去。 [GICS 方法入口](https://www.msci.com/indexes/index-resources/gics) · [NAICS 2022](https://www.census.gov/naics/reference_files_tools/2022_NAICS_Manual.pdf)
++
++消费者保护、监管状态及许可数据延用 P1-A 证据等级。E1 原始证据只证明实际被测对象。公司依法申报的报表与经营陈述必须分开，后者要经独立核对或原表勾稽才可提升证据等级。间接变量留在相应观察层，缺数据保持 UNKNOWN，不计作质量分。公司 现金流、ROIC、品牌和行业增长均无法在本轮推出合理估值、股票回报或组合超额。 [P1-A 投资假设](P1A_INVESTMENT_HYPOTHESES.md) · [指标字典](P1A_METRIC_DICTIONARY.csv) · [证伪条件](P1A_FALSIFICATION_CRITERIA.md)
++
++## 自动化边界
++
++| 路径 | 能做与前提 |
++|---|---|
++| 自动化 | 下载或从已批准缓存读取当期目录，检测全量、文件尾标、ETF/测试标志和代码别名；核 CIK 唯一性、时间戳、accession、币种与单位；抽取公司层 XBRL 可重算项目，记录失配。全国 SEC 映射的可重复接入仍待验证 |
++| 半自动 | 从年报项定位业务与财务附注，摘录原定义、页表和实际公开时间，提出跨报表勾稽。监管变动采用同法域原文。访问受限时选公开合规路径或保留失败 |
++| 人工判断 | 搞清重复购买原因、有效替代集、品牌偏好与渠道壁垒、定价导致的销量变化、经营口径及消费者伤害。对照失败时应留未验证，不用自动关键词完成实质分类 |
++| 成本与权限 | 当前证券目录、官方报表和文档验证无数据采购。需公网公开访问与足够磁盘存放小样本。NIQ、完整历史证券主档、SKU 扫描或品牌队列如需外部权限须另行批准；当前没有许可证，也未核实采购报价 |
++
++## 来源和原始证据
++
++除特别标明，本机探测于 2026-12-11 14:47:19–14:47:21 UTC 启动，检索和交叉核对在同日 14:47–14:49 UTC。记录的 HTTP 状态是本机结果。浏览证据仅表示实际看到公开内容。URL、重定向、错误、时间、范围及响应哈希保存在本地归档 `soft16-p1b-universe-evidence-nubge5pg/network_checks.json`。完整保存 U01、U02、U05、U06 的响应字节；网页浏览核对保留来源、读到的内容要点和定位，未保存完整网页正文。样本行内保存对应目录原行。 [实施建议](P1B_RECOMMENDATION.md)
++
++| ID | 来源 | 结果及限度 |
++|---|---|---|
++| U01 | [Nasdaq 上市文件](https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt) | 主机 200。目录原文可读 |
++| U02 | [其他美国交易所目录](https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt) | 主机 200。目录原文可读 |
++| U03 | [SEC 证券映射文件](https://www.sec.gov/files/company_tickers_exchange.json) | 主机 403。浏览可读JSON，主机403；全量映射未拉取 |
++| U04 | [Nasdaq Trader 字段定义](https://www.nasdaqtrader.com/Trader.aspx?id=SymbolDirDefs) | 主机 200。检索和主机可读 |
++| U05 | [SEC Costco submissions](https://data.sec.gov/submissions/CIK0000909832.json) | 主机 200。主机可读，保留JSON |
++| U06 | [SEC Costco Company Facts](https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json) | 主机 200。主机可读，保留JSON |
++| U07 | [Costco FY2026 10-K](https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/cost-20260830.htm) | 主机 403。浏览核对续费定义；主机403 |
++| U08 | [Chewy FY2025 10-K](https://www.sec.gov/Archives/edgar/data/1766502/000176650226000034/chwy-20260201.htm) | 主机 403。浏览核对 Autoship 定义；主机403 |
++| U09 | [P&G FY2026 10-Q](https://www.sec.gov/Archives/edgar/data/80424/000008042426000011/pg-20251231.htm) | 主机 403。浏览核对量价结构叙述；主机403 |
++| U10 | [NIQ Homescan 说明](https://kiltsdata.chicagobooth.edu/docs/datasets/niq-homescan-panel/) | 主机 200。主机可读，微观数据未取 |
++| U11 | [NIQ 许可与订阅](https://www.chicagobooth.edu/research/kilts/research-data/nielseniq/pricing) | 主机 200。主机可读，仅查访问条件 |
++| U12 | [USDA FoodAPS 文档](https://www.ers.usda.gov/data-products/foodaps-national-household-food-acquisition-and-purchase-survey/documentation) | 主机 200。主机可读，未入户级数据文件 |
++| U13 | [BLS 消费支出公共使用指南](https://www.bls.gov/cex/pumd-getting-started-guide.htm) | 主机 403。浏览核对两周日记，主机403 |
++| U14 | [BLS 平均价方法镜像](https://blsmon1.bls.gov/cpi/factsheets/average-prices.htm) | 主机 RemoteDisconnected。主机断开，浏览核对BLS官方方法 |
++| U15 | [Census 行业集中度表](https://data.census.gov/table/ECNSIZE2022.EC2200SIZECONCEN) | 主机 403。公开索引可定位官方表号；浏览正文依赖 JavaScript，未读取数据表 |
++| U16 | [SEC EDGAR API 文档](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) | 主机 403。浏览核对；SEC主站主机403，数据接口见U05/U06 |
++| U17 | [SEC Form 25](https://www.sec.gov/files/form25.pdf) | 主机 403。浏览定位原表；主机403 |
++| U18 | [SEC ADR 公告](https://www.sec.gov/files/investor/alerts/adr-bulletin.pdf) | 主机 403。浏览定位，主机403 |
++| U19 | [Imperial Brands ADR 页](https://www.imperialbrandsplc.com/investor-hub/shareholder-centre/managing-your-shares) | 主机 200。浏览核对身份，主机200但正文标记未命中 |
++| U20 | [美国 Census NAICS 手册](https://www.census.gov/naics/reference_files_tools/2022_NAICS_Manual.pdf) | 主机 200。主机PDF成功，分类定义而非证券成员表 |
++| U21 | [MSCI GICS 方法说明](https://www.msci.com/indexes/index-resources/gics) | 主机 200。浏览核对，主机200但正文标记未命中 |
++| U22 | [SEC 财务报表数据目录](https://www.sec.gov/data-research/sec-markets-data/financial-statement-data-sets) | 主机 403。浏览有季度数据表，主机403 |
++| U23 | [Japan Tobacco 备用发行人入口](https://www.jt.com/investors/stock/adr/index.html) | 主机 403。主机403，路径有效性UNKNOWN；身份另以U26/U30核对 |
++| U24 | [SEC Form 8-K](https://www.sec.gov/about/form8-k.pdf) | 主机 403。浏览定位 Item 2.01，主机403 |
++| U25 | [SEC EDGAR 检索说明](https://www.sec.gov/search-filings/edgar-search-assistance/accessing-edgar-data) | 主机 403。浏览确认证券关联档案说明，主机403 |
++| U26 | [Citi 非赞助存托列表](https://depositaryreceipts.citi.com/adr/guides/unsponlink.aspx?Link=PDF&region=ASIA#page=15) | 浏览确认 JAPAY 1:2，存托没有构成美国交易所挂牌 |
++| U27 | [Flutter 英国上市退出披露](https://flutter.com/investors/shareholder-information/london-stock-exchange-listing/) | 浏览确认公告所列有效日和继续纽约挂牌 |
++| U28 | [Diageo ADS 官方FAQ](https://www.diageo.com/en/investors/shareholder-centre/adr-shares/adr-shares-faqs) | 浏览确认 DEO 对应 ADS、1:4 |
++| U29 | [Brown-Forman 股份类别](https://investors.brown-forman.com/investors/stock-information/stock-quote/default.aspx) | 浏览验证 BF.A 和 BF.B 同一企业 |
++| U30 | [BNY Japan Tobacco 存托条目](https://www.adrbny.com/directory/dr-details.471105205.html) | 浏览确认 OTC 身份；历史挂牌记录不在此表 |
++| U31 | [NIQ RMS Scanner 文档](https://kiltsdata.chicagobooth.edu/docs/datasets/niq-rms-scanner/) | 浏览核对周级原观测、年更新与订阅，底表未取得 |
++| U32 | [USDA FoodAPS 历史背景](https://www.ers.usda.gov/data-products/foodaps-national-household-food-acquisition-and-purchase-survey/background) | 浏览核对入户时间和家庭七日观察 |
++| U33 | [消费者惯性识别方法](https://onlinelibrary.wiley.com/doi/10.1111/j.1756-2171.2010.00106.x) | 公开摘要区分习惯与固定偏好，用作方法而非个股结果 |
++| U34 | [SEC 非GAAP 财务指引](https://www.sec.gov/rules-regulations/staff-guidance/corporation-finance-interpretations/non-gaap-financial-measures) | 公开指引§102.07路径用于FCF口径，沿用P1-A已核来源 |
++| U35 | [BLS 平均价官方方法](https://www.bls.gov/cpi/factsheets/average-prices.htm) | 浏览核对规格与零售均价用途 |
++| U36 | [其他披露筛查样例](https://www.sec.gov/edgar/search/) | PLNT、ROL、ORLY 只定位原申报链接，逐项URL见样本，未做公司实证 |
++
++共探测 25 个主机入口，9 个命中正文标记。其余含访问错误或标记未命中。固定原件 SHA-256 可用于重算样本。
++
++- `U01.raw` · `aab6dc97d4eba8b3a7bbcde5c9c07cc3fb53f82c5430f002ab3e41b3776ace99`
++- `U02.raw` · `02251f8c42c3cedf4c42d7244cd81dac0a7c7f25a3f6528db7afc27c9c5c5f75`
++- `U05.raw` · `687e8bc66a80df9ad5445668d5d8e2b0063bd6b436cd994501be5ec713c3dbb3`
++- `U06.raw` · `e0cc414720f9520adb0923bc4e49b1b023236faed6245a4c10ac50b161ebf32a`
++- V1 原候选配置 `legacy-universe.csv` · `cfea815ce9a68627cf5e861e61fc00bf804606b96aa7d0db5065b8472e9e20a5`
